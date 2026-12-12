@@ -63,7 +63,7 @@ for name in ("panel", "board", "battery", "module", "key_switches", "menu_switch
 c = plt.Circle((eb.MODULE[0] + 9, eb.MODULE[1] + 3), 10, fc="none", ec="#c0392b", ls=":", lw=1)
 top.add_patch(c)
 top.text(eb.MODULE[0] + 9, -6, "天線淨空 r10", ha="center", fontsize=8, color="#c0392b")
-for txt, x, y in (("ESP32-S3\n模組(背面)", 144.5, 15), ("電池 21×140×4.0\n(主板背面)", 147, 135),
+for txt, x, y in (("ESP32-S3\n模組(背面)", 144.5, 15), (f"電池 {eb.BATTERY[4]:.1f}×{eb.BATTERY[2]:.0f}×{eb.BATTERY[3]:.0f}\n(主板背面)", eb.BATTERY[0], 120),
                   ("40P 排線座", 128, 161), ("USB-C", 144, 191), ("電源", 166, 20), ("Menu", 166, 92),
                   ("翻頁鍵", 128, 92), ("面板", 112, 60)):
     top.text(x, y, txt, ha="center", va="center", fontsize=8)
@@ -83,7 +83,7 @@ for ax, y, title in ((secs[0], 15.0, "剖面 y15：模組區"), (secs[1], 92.0, 
             ax.fill(poly[:, 0], poly[:, 1], fc=STYLE[name][0], ec="k", lw=0.4,
                     alpha=0.5 if name == "panel" else 0.9)
     ax.set_xlim(112, 164)
-    ax.set_ylim(12.5, -2.5)
+    ax.set_ylim(eb.T_GRIP + 1.5, -2.5)
     ax.set_aspect("equal")
     ax.set_title(title + "（上 = 正面）", fontsize=11)
     ax.set_xlabel("x")

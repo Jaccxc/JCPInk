@@ -6,6 +6,8 @@ Parametric build123d model of concept B, the asymmetric right-hand grip. It foll
 
 **Second change:** the back is printed, not aluminium (user decision, 2026-12-12). It is a 1.4 mm PETG plate with about the bending stiffness of the canvas's 0.4 mm aluminium. The reading area is 6.0 mm thick instead of 5.0, and the enclosure weighs about 16 g more.
 
+**Third change:** the grip is 12.5 mm thick instead of 11 (user decision, 2026-12-12), so it takes a real 4.0 × 25 × 130 mm cell. The TPU skin is printed flat and glued on, because the user's printer has a single nozzle with an AMS.
+
 ```
 python enclosure_b.py      # writes out/, prints interference check and mass
 ```
@@ -19,13 +21,14 @@ Axes follow the drawing:
 
 | File | Qty | Material | Print orientation | Mass |
 |---|---|---|---|---|
-| `front_frame.stl` | 1 | PETG, matte if possible. PETG-CF is stiffer but must stay ≥ 10 mm from the antenna, which sits under this frame in concept B ([print-materials](../../docs/research/print-materials.md)) | Front face down on a smooth or textured PEI plate. No supports: the 0.8 mm lip is the first layers. | 22.8 g |
-| `grip_cover_petg.stl` + `grip_cover_tpu.stl` | 1 | Dual material: PETG core plus 0.6 mm TPU skin. Load both STLs as one object with two parts. | Upright, long edge along Z. The top end wall bridges about 25 mm. | 13.8 g |
+| `front_frame.stl` | 1 | PETG Basic (matte if possible). PETG-CF is stiffer but must stay ≥ 10 mm from the antenna, which sits under this frame in concept B ([print-materials](../../docs/research/print-materials.md)) | Front face down on a smooth or textured PEI plate. No supports: the 0.8 mm lip is the first layers. | 22.8 g |
+| `grip_cover_petg.stl` | 1 | PETG Basic | Upright, long edge along Z. The top end wall bridges about 25 mm. | ≈ 13 g |
+| `grip_skin_tpu_flat.stl` | 1 | TPU 95A HF from the external spool (it can't go through the AMS) | Flat on the bed, 0.6 mm thick (3 layers). Glue it into the 0.6 mm recess of the core, starting at the tongue edge (X = 0 in the file) and wrapping around to the outer side. Use flexible CA or contact cement (not tested). The grip surface is a straight extrusion along Y, so the strip unrolls exactly | ≈ 1 g |
 | `key_cap.stl` | 2 | PETG | Flange on the bed, rounded bar up. The same cap fits both keys. | <1 g |
 | `small_cap.stl` | 2 | PETG | Face up | <1 g |
 | `back_plate.stl` | 1 | PETG, 100 % solid (1.4 mm is all perimeters and top/bottom layers) | Outer face down on a textured PEI plate. Glue it to the frame ledge all round so the two act as one stiff section. | 39.9 g |
 
-**Mass:** about 78 g, all printed. The canvas estimated 60 g with an aluminium back.
+**Mass:** about 78 g, all printed (frame 22.8, grip cover with skin 14.3, back 39.9). The canvas estimated 60 g with an aluminium back.
 
 **Other outputs:**
 - `assembly.step` has everything in place.
@@ -42,7 +45,7 @@ Drawing: `renders/interior.png` (`python interior_drawing.py`). All parts below 
 | Mainboard | x 135–160, y 2–182, z 3.7–4.5 (0.8 mm) | Corners follow the R13 outline. Cutout for the mid-mount USB-C |
 | Front-side parts | z 1.2–3.7 | At most **2.5 mm** tall: page-key switches (1.7 mm, under the bars at y 78 / 106), side switches, PMIC, FH12 |
 | ESP32-S3-WROOM-1 | Back side, x 135.5–153.5, y 2.3–27.8 | 3.1 mm tall. Antenna end at the board's top edge. Shifted left so it clears the R13 corner |
-| Battery | Back side, x 136.5–157.5, y 30–170, z 4.8–8.8 | Placeholder 21 × 140 × 4.0 mm until a real cell is picked (`docs/research/battery.md`). 21 mm is the widest 4 mm cell that clears the rounded grip back |
+| Battery | Back side, x 133.9–158.9, y 30–160, z 4.8–8.8 | **4025130 LiPo**: 4.0 × 25 × 130 mm, 1500 mAh listed (`docs/research/battery.md`). 0.87 mm clearance to the cover. 14 mm of spare length in case the 130 mm excludes the protection board |
 | Power key | Outer side, y 20 | Side-push switch on the board edge. Moved from the top end: the module and antenna now sit there |
 | Menu key | Outer side, y 92 | Side-push switch |
 | USB-C | Bottom end, x 144, centred on the board plane (z 4.1) | Mid-mount receptacle |
@@ -53,7 +56,7 @@ Drawing: `renders/interior.png` (`python interior_drawing.py`). All parts below 
 
 ## Checked
 
-- **Outline:** 162 × 184 mm. Reading area 6.0 mm thick, grip 11.0 mm (asserted in the script).
+- **Outline:** 162 × 184 mm. Reading area 6.0 mm thick, grip 12.5 mm (asserted in the script).
 - **Interference:** none between the printed parts, the panel envelope (3.5 mm reserved), the back plate, the board and the battery.
 
 Renders are in `renders/`.
@@ -61,16 +64,17 @@ Renders are in `renders/`.
 ## Differences from the canvas, and why
 
 1. **Raised bar keys:** user request, Kobo style. They replace the canvas's 10 × 16 near-flush keys and their end ridges. Each bar has one switch under its centre, so pressing an end tilts it a little inside the 0.15 mm clearance.
-2. **Battery at most 21 mm wide:** the canvas's 25 × 140 × 4.0 cell runs into the rounded grip back, about 230 mm³ of overlap. The widest 4 mm cell that fits is 21 mm. That is 84 % of the canvas volume and about 73 % of the original 3 × 60 × 90 cell. Either source a 21 mm cell or make the grip back flatter.
+2. **Grip 12.5 mm and a reshaped back:** at the canvas's 11 mm the widest cell that fits is about 22 mm, but long retail cells are 25 mm wide (`docs/research/battery.md`). The user chose a thicker grip. Thickness alone left only 0.15 mm around a 25 mm cell. So the ramp top also moves 2 mm toward the screen and the back's outer corner is a little squarer. The outline stays 162 × 184.
 3. **Locating mark between the keys:** a 0.4 mm groove instead of a raised ridge. The frame prints face down, so a raised ridge on the front face can't be printed.
 4. **End screws at x 152, not 156:** the R13 corner starts at x 149, so at x 156 the screw head would sit on the curve.
 5. **Cover tabs only locate:** the 1.0 mm tabs sit in slots in the 1.4 mm back plate and stop the cover sliding. The two end screws and tape on the tongue hold the cover on.
-6. **Printed back, reading area 6.0 mm:** user decision, see the top of this file. Stack: lip 0.8 + panel 3.5 + gap 0.3 + back 1.4. The grip stays 11.0 mm; its ramp starts 1 mm higher.
+6. **Printed back, reading area 6.0 mm:** user decision, see the top of this file. Stack: lip 0.8 + panel 3.5 + gap 0.3 + back 1.4. Its ramp starts 1 mm higher.
 7. **Power key on the outer side (y 20), not the top end:** see Interior.
+8. **TPU skin printed flat and glued:** the user's printer is single-nozzle with an AMS, and TPU 95A HF can't go through the AMS. The skin covers the outer face only, so the tongue tip and the bottom 0.6 mm of the outer side are PETG.
 
 ## Open until parts arrive
 
 - **Panel stack thickness:** 3.5 mm is reserved. Measure the EC078KH7 and update `PANEL_STACK`.
 - **FPC tail positions:** the notch is at x 28–102 on the bottom edge. The KH7 has three tails: main, front light and touch. A jumper FFC from the tail to the board connector has to pass behind the panel, where the gap is 0.3 mm, then drop about 2 mm into the FH12 at x 133–135. Measure the tail length and stiffener before routing the board.
-- **Battery:** pick a real cell. The grip fits about 4.0 × 21 × 140 mm. A 12 mm grip instead of 11 mm would allow a 5.0 mm cell.
+- **Battery:** check the real 4025130: whether 130 mm includes the protection board, and its lead exit. Pouch cells swell with age, and there is about 2 mm above it.
 - **Key switch:** height and actuator position (EVQ-P7 class) set the flange and nub dimensions.

@@ -3,7 +3,9 @@
 Geometry follows the design canvas "JCPInk 外觀概念 v0.1" (B drawings, stack-up,
 parts), with changes from the user (2026-12-12): Kobo-style raised bar keys at
 mid-height (the IMU flips the UI for left-hand use, so the device stays
-180-degree symmetric), and a printed PETG back instead of aluminium.
+180-degree symmetric), a printed PETG back instead of aluminium, a 12.5 mm grip
+for a 25 mm wide cell, and a TPU skin printed flat and glued on (single-nozzle
+printer, so no PETG + TPU co-print).
 
 Axes are the drawing's: X right from the front-left edge, Y down from the top
 edge, Z into the device (front face z = 0). Right-handed, so nothing is mirrored.
@@ -12,8 +14,10 @@ Run:  python enclosure_b.py   -> out/*.stl, out/*.step
 """
 from pathlib import Path
 
+import numpy as np
+
 from build123d import (Align, Bezier, Box, BuildSketch, Cylinder,
-                       Line, Pos, Rectangle, RectangleRounded, Rot,
+                       Line, Polyline, PositionMode, Pos, Rectangle, RectangleRounded, Rot, Wire,
                        Axis, export_step, export_stl, extrude, fillet,
                        make_face, offset)
 
@@ -23,7 +27,9 @@ W, H = 162.0, 184.0
 R_LEFT, R_RIGHT = 8.0, 13.0
 PANEL = (5.4, 4.0, 127.6, 173.8)       # x, y, w, h  (EC078KH7 / ED078KC1 outline)
 WINDOW = (9.5, 8.6, 119.4, 159.0)      # visible opening = active area + ~0.4/side
-LIP, SKIN, T_READ, T_GRIP = 0.8, 1.2, 6.0, 11.0   # 6.0 = lip 0.8 + panel 3.5 + gap 0.3 + back 1.4
+LIP, SKIN, T_READ, T_GRIP = 0.8, 1.2, 6.0, 12.5   # 6.0 = lip 0.8 + panel 3.5 + gap 0.3 + back 1.4;
+                                                  # grip 12.5 (was 11) fits a 25 mm wide 4 mm cell
+SKIN_T = 0.6                           # TPU skin thickness
 PANEL_STACK = 3.5                      # reserved until the KH7 stack is measured
 BACK, BACK_X1 = 1.4, 126.0             # printed PETG back plate (user, 2026-12-12: no aluminium);
                                        # 1.4 mm PETG ~ bending stiffness of 0.4 mm Al
@@ -45,7 +51,8 @@ HOOK_YS = (26.0, 88.0, 150.0)          # cover tabs that locate in back-plate sl
 BOARD_X, BOARD_Y, BOARD_Z0 = (135.0, 160.0), (2.0, 182.0), 3.7
 MODULE = (135.5, 2.3, 18.0, 25.5, 3.1)            # ESP32-S3-WROOM-1: x, y, w, l, h (back side);
                                                   # antenna end at the top edge, shifted left to clear the R13 corner
-BATTERY = (147.0, 30.0, 21.0, 140.0, 4.0)         # cx, y0, w, l, t: placeholder until a real cell is picked
+BATTERY = (146.4, 30.0, 25.0, 130.0, 4.0)         # cx, y0, w, l, t: 4025130 LiPo (1500 mAh listed);
+                                                  # 14 mm spare to y 174 in case 130 excludes the PCM
 USB_X = 144.0
 POWER_Y = 20.0                         # power key on the outer side, 10+ mm below the antenna
 
@@ -112,19 +119,25 @@ def P(x, z):
     return (x, 0, z)
 
 
+G, F = T_GRIP, T_GRIP - SKIN                                # outer and inner back of the grip
+# 2026-12-12: ramp top 2 mm further left and a squarer back corner than the canvas,
+# so the 25 mm cell gets 0.5 mm clearance at 12.5 mm grip thickness
 OUTER = [Line(P(121, T_READ), P(122, T_READ + 0.8)), Line(P(122, T_READ + 0.8), P(124, T_READ + 0.8)),
-         Bezier(P(124, T_READ + 0.8), P(130.5, T_READ + 0.8), P(134, 11), P(140, 11)),
-         Line(P(140, 11), P(151, 11)),
-         Bezier(P(151, 11), P(158, 11), P(162, 9.8), P(162, 4.5)),
+         Bezier(P(124, T_READ + 0.8), P(128.5, T_READ + 0.8), P(132, G), P(138, G)),
+         Line(P(138, G), P(151, G)),
+         Bezier(P(151, G), P(159, G), P(162, G - SKIN - 1.0), P(162, 4.5)),
          Line(P(162, 4.5), P(162, SKIN))]
 INNER = [Line(P(162, SKIN), P(160.8, SKIN)), Line(P(160.8, SKIN), P(160.8, 4.5)),
-         Bezier(P(160.8, 4.5), P(160.8, 8.6), P(157.6, 9.8), P(151, 9.8)),
-         Line(P(151, 9.8), P(140.4, 9.8)),
-         Bezier(P(140.4, 9.8), P(135.6, 9.8), P(132.6, T_READ), P(126, T_READ)),
+         Bezier(P(160.8, 4.5), P(160.8, F - SKIN + 0.9), P(158.5, F), P(151, F)),
+         Line(P(151, F), P(138.4, F)),
+         Bezier(P(138.4, F), P(133.6, F), P(130.6, T_READ), P(126, T_READ)),
          Line(P(126, T_READ), P(121, T_READ))]
 SHELL = make_face(OUTER + INNER)                              # 1.2 mm cover section (XZ)
 REGION = make_face([Line(P(121, SKIN), P(121, T_READ))] + OUTER + [Line(P(162, SKIN), P(121, SKIN))])
-CORE = offset(REGION, -0.6)                                   # everything deeper than the TPU skin
+CORE = offset(REGION, -SKIN_T)                                # everything deeper than the TPU skin
+SKIN_X0, SKIN_Z0 = 121.6, SKIN + SKIN_T                       # skin covers the outer face only, not the tips
+SKIN_BAND = (SHELL - CORE) & make_face([Line(P(SKIN_X0, SKIN_Z0), P(170, SKIN_Z0)), Line(P(170, SKIN_Z0), P(170, 20)),
+                                        Line(P(170, 20), P(SKIN_X0, 20)), Line(P(SKIN_X0, 20), P(SKIN_X0, SKIN_Z0))])
 
 
 def along_y(face, y0, y1):
@@ -132,9 +145,10 @@ def along_y(face, y0, y1):
 
 
 def grip_cover():
-    """Returns (petg_core, tpu_skin): two bodies printed together, upright."""
-    skin = along_y(SHELL, 0, H) - along_y(CORE, -1, H + 1)
-    core = along_y(SHELL, 0, H) & along_y(CORE, -1, H + 1)
+    """Returns (petg_core, tpu_skin) in place. The core prints upright; the skin is printed
+    flat (see skin_flat) and glued into the 0.6 mm recess."""
+    skin = along_y(SKIN_BAND, 0, H)
+    core = along_y(SHELL, 0, H) - skin
     # end walls: a 1.2 mm band that follows the outline, so the R13 corners stay closed
     ends = rect(GRIP_X0 - 1, -1, W - GRIP_X0 + 2, 20) + rect(GRIP_X0 - 1, H - 19, W - GRIP_X0 + 2, 20)
     band = (O - offset(O, -SKIN)) & ends
@@ -150,6 +164,29 @@ def grip_cover():
         core -= c
         skin -= c
     return core & PRISM, skin & PRISM
+
+
+def ymin(x):
+    """Top edge of the outline at x (the R13 corner on the right)."""
+    c = W - R_RIGHT
+    return 0.0 if x <= c else R_RIGHT - np.sqrt(max(R_RIGHT ** 2 - (x - c) ** 2, 0.0))
+
+
+def skin_flat():
+    """TPU skin unrolled flat: X runs along the grip profile (from the tongue to the outer side),
+    Y is the device's Y. The grip surface is a straight extrusion along Y, so it unrolls exactly.
+    shortcut: length measured on the outer surface (~0.5 mm long vs the mid-surface); trim at the side edge."""
+    w = Wire(OUTER)
+    s = np.linspace(0, w.length, 800)
+    pts = [w.position_at(d, position_mode=PositionMode.LENGTH) for d in s]
+    keep = [(d, p.X) for d, p in zip(s, pts) if p.X >= SKIN_X0 - 1e-6 and p.Z >= SKIN_Z0 - 1e-6]
+    u0, u1 = keep[0][0], keep[-1][0]
+    top = [(d - u0, ymin(x)) for d, x in keep]
+    bottom = [(d - u0, H - ymin(x)) for d, x in reversed(keep)]
+    face = make_face(Polyline(*top, *bottom, close=True))
+    for cy in (POWER_Y, 92.0):                                    # side-key holes: z 1.65-4.35 on the side wall
+        face -= rect(u1 - u0 - (4.35 - SKIN_Z0), cy - (SMALL[0] + 0.3) / 2, 5, SMALL[0] + 0.3)
+    return extrude(face, amount=SKIN_T)
 
 
 def key_cap():
@@ -184,7 +221,6 @@ def dummies():
                                                      BOARD_Y[1] - BOARD_Y[0])
                       - rect(USB_X - 4.6, 175.0, 9.2, 10), b0, b1),            # mid-mount USB-C cutout
         "module": box(MODULE[0], MODULE[1], b1, MODULE[2], MODULE[3], MODULE[4]),
-        # widest 4 mm cell that clears the rounded grip back is 21 mm
         "battery": box(bx - bw / 2, by, b1 + 0.3, bw, bl, bt),
         "key_switches": sum((box(KEY_CX - 2, ky - 1.5, b0 - 1.7, 4, 3, 1.7) for ky in KEY_YS[1:]),
                             box(KEY_CX - 2, KEY_YS[0] - 1.5, b0 - 1.7, 4, 3, 1.7)),
@@ -219,14 +255,16 @@ if __name__ == "__main__":
                 clashes[(a, b)] = round(v, 1)
     print("interference > 0.5 mm3:", clashes or "none")
 
-    for name, part in {"front_frame": frame, "grip_cover_petg": core, "grip_cover_tpu": skin,
+    flat = skin_flat()
+    assert abs(flat.volume - skin.volume) / skin.volume < 0.03, (flat.volume, skin.volume)
+    for name, part in {"front_frame": frame, "grip_cover_petg": core, "grip_skin_tpu_flat": flat,
                        "key_cap": key_cap(), "small_cap": small_cap()}.items():
         export_stl(part, str(OUT / f"{name}.stl"), tolerance=0.01, angular_tolerance=0.05)
         export_step(part, str(OUT / f"{name}.step"))
     export_stl(slab(BACK_PLATE, 0, BACK), str(OUT / "back_plate.stl"))
     export_step(slab(BACK_PLATE, 0, BACK), str(OUT / "back_plate.step"))
     export_step(frame + core + skin + caps[0] + caps[1] + d["back_plate"], str(OUT / "assembly.step"))
-    for name, part in {**d, "caps": caps[0] + caps[1]}.items():
+    for name, part in {**d, "caps": caps[0] + caps[1], "tpu_skin": skin}.items():
         export_stl(part, str(OUT / f"_dummy_{name}.stl"))
 
     back = BACK_PLATE.area * BACK * PETG / 1000
