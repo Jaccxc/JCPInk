@@ -31,7 +31,25 @@ Axes follow the drawing:
 - `assembly.step` has everything in place.
 - The `_dummy_*.stl` files are the panel, board, battery and back plate, used for checks and renders.
 
-**Hardware:** 2 × M2 × 6 self-tapping screws, one through each grip end face into the front frame. Use nylon at the top end if the antenna needs it (keep-out r = 10 mm around x 147.5, y 12).
+**Hardware:** 2 × M2 × 6 self-tapping screws, one through each grip end face into the front frame. Use a nylon screw at the top end: it sits about 8 mm from the ESP32 antenna.
+
+## Interior (layout v2, 2026-12-12)
+
+Drawing: `renders/interior.png` (`python interior_drawing.py`). All parts below are dummies in `enclosure_b.py` and pass the interference check.
+
+| Part | Where | Notes |
+|---|---|---|
+| Mainboard | x 135–160, y 2–182, z 3.7–4.5 (0.8 mm) | Corners follow the R13 outline. Cutout for the mid-mount USB-C |
+| Front-side parts | z 1.2–3.7 | At most **2.5 mm** tall: page-key switches (1.7 mm, under the bars at y 78 / 106), side switches, PMIC, FH12 |
+| ESP32-S3-WROOM-1 | Back side, x 135.5–153.5, y 2.3–27.8 | 3.1 mm tall. Antenna end at the board's top edge. Shifted left so it clears the R13 corner |
+| Battery | Back side, x 136.5–157.5, y 30–170, z 4.8–8.8 | Placeholder 21 × 140 × 4.0 mm until a real cell is picked (`docs/research/battery.md`). 21 mm is the widest 4 mm cell that clears the rounded grip back |
+| Power key | Outer side, y 20 | Side-push switch on the board edge. Moved from the top end: the module and antenna now sit there |
+| Menu key | Outer side, y 92 | Side-push switch |
+| USB-C | Bottom end, x 144, centred on the board plane (z 4.1) | Mid-mount receptacle |
+| 40P panel connector (FH12-40S) | Front side, x 135–140.5, y 148–173.6 | The FFC enters from the panel side (−x) |
+| Screw bosses | End under the board (z ≤ 3.6) | |
+
+**Why the module sits at the top end:** the WROOM module is 3.1 mm tall. It fits on neither side of the board where the battery is: the front side has 2.5 mm, the back side 0.3 mm. So the battery starts below the module.
 
 ## Checked
 
@@ -48,9 +66,11 @@ Renders are in `renders/`.
 4. **End screws at x 152, not 156:** the R13 corner starts at x 149, so at x 156 the screw head would sit on the curve.
 5. **Cover tabs only locate:** the 1.0 mm tabs sit in slots in the 1.4 mm back plate and stop the cover sliding. The two end screws and tape on the tongue hold the cover on.
 6. **Printed back, reading area 6.0 mm:** user decision, see the top of this file. Stack: lip 0.8 + panel 3.5 + gap 0.3 + back 1.4. The grip stays 11.0 mm; its ramp starts 1 mm higher.
+7. **Power key on the outer side (y 20), not the top end:** see Interior.
 
 ## Open until parts arrive
 
 - **Panel stack thickness:** 3.5 mm is reserved. Measure the EC078KH7 and update `PANEL_STACK`.
-- **FPC tail positions:** the notch is at x 28–102 on the bottom edge. The KH7 has three tails: main, front light and touch.
+- **FPC tail positions:** the notch is at x 28–102 on the bottom edge. The KH7 has three tails: main, front light and touch. A jumper FFC from the tail to the board connector has to pass behind the panel, where the gap is 0.3 mm, then drop about 2 mm into the FH12 at x 133–135. Measure the tail length and stiffener before routing the board.
+- **Battery:** pick a real cell. The grip fits about 4.0 × 21 × 140 mm. A 12 mm grip instead of 11 mm would allow a 5.0 mm cell.
 - **Key switch:** height and actuator position (EVQ-P7 class) set the flange and nub dimensions.

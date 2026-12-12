@@ -40,6 +40,15 @@ SCREW_X, SCREW_Z = 152.0, 2.2          # M2 self-tapping along Y, one per grip e
                                        # head on the flat end face (R13 corner starts at x 149)
 HOOK_YS = (26.0, 88.0, 150.0)          # cover tabs that locate in back-plate slots
 
+# Grip interior (layout v2, 2026-12-12). Board z 3.7-4.5: front side <= 2.5 mm parts,
+# WROOM module on the back at the top end (antenna up), battery behind the board below it.
+BOARD_X, BOARD_Y, BOARD_Z0 = (135.0, 160.0), (2.0, 182.0), 3.7
+MODULE = (135.5, 2.3, 18.0, 25.5, 3.1)            # ESP32-S3-WROOM-1: x, y, w, l, h (back side);
+                                                  # antenna end at the top edge, shifted left to clear the R13 corner
+BATTERY = (147.0, 30.0, 21.0, 140.0, 4.0)         # cx, y0, w, l, t: placeholder until a real cell is picked
+USB_X = 144.0
+POWER_Y = 20.0                         # power key on the outer side, 10+ mm below the antenna
+
 PETG, TPU = 1.27, 1.21                 # g/cm3
 
 
@@ -93,8 +102,8 @@ def front_frame():
                            KEY_W + 2 * KEY_CLR, KEY_H + 2 * KEY_CLR, KEY_R + KEY_CLR), -1, SKIN + 1)
     # locating mark between the keys: a groove, since the face prints flat on the bed
     part -= slab(rect(KEY_CX - 3, KEY_CY - 0.6, 6, 1.2), -1, 0.4)
-    for y0, y1 in ((SKIN, 7.5), (176.5, H - SKIN)):           # M2 screw blocks, under the USB board
-        part += (Pos(SCREW_X, (y0 + y1) / 2, (SKIN + 3.9) / 2) * Box(6, y1 - y0, 3.9 - SKIN)) & slab(inner, 0, T_GRIP)
+    for y0, y1 in ((SKIN, 7.5), (176.5, H - SKIN)):           # M2 screw blocks, under the mainboard
+        part += (Pos(SCREW_X, (y0 + y1) / 2, (SKIN + BOARD_Z0 - 0.1) / 2) * Box(6, y1 - y0, BOARD_Z0 - 0.1 - SKIN)) & slab(inner, 0, T_GRIP)
         part -= ybar(SCREW_X, SCREW_Z, 1.6, y0 - 0.1, y1 + 0.1)
     return part & PRISM
 
@@ -132,11 +141,11 @@ def grip_cover():
     core += (along_y(REGION, -1, H + 1) & slab(band, -1, T_GRIP + 1)) - skin
     for hy in HOOK_YS:
         core += Pos(122.0, hy + 4.0, T_READ - 0.5) * Box(1.0, 7.6, 1.0)   # 1.0 deep into the 1.4 mm plate
-    cuts = [Pos(143.0, 0.5, 5.5) * Box(SMALL[0] + 0.3, 3, SMALL[1] + 0.3),        # power, top end
-            Pos(161.5, 92.0, 3.7) * Box(4, SMALL[0] + 0.3, SMALL[1] + 0.3),       # menu, outer side
+    cuts = [Pos(161.5, POWER_Y, 3.0) * Box(4, SMALL[0] + 0.3, SMALL[1] + 0.3),     # power, outer side
+            Pos(161.5, 92.0, 3.0) * Box(4, SMALL[0] + 0.3, SMALL[1] + 0.3),       # menu, outer side
             ybar(SCREW_X, SCREW_Z, 2.2, -1, 3), ybar(SCREW_X, SCREW_Z, 2.2, H - 3, H + 1)]
     usb = Box(9.2, 4, 3.4)
-    cuts.append(Pos(144.0, H - 0.5, 6.1) * fillet(usb.edges().filter_by(Axis.Y), 1.4))
+    cuts.append(Pos(USB_X, H - 0.5, BOARD_Z0 + 0.4) * fillet(usb.edges().filter_by(Axis.Y), 1.4))
     for c in cuts:
         core -= c
         skin -= c
@@ -159,15 +168,30 @@ def small_cap():
     return cap
 
 
+def box(x, y, z, w, l, h):
+    return Pos(x + w / 2, y + l / 2, z + h / 2) * Box(w, l, h)
+
+
 def dummies():
     """Non-printed parts, for interference checks and renders only."""
     px, py, pw, ph = PANEL
+    b0, b1 = BOARD_Z0, BOARD_Z0 + 0.8
+    bx, by, bw, bl, bt = BATTERY
     return {
         "panel": Pos(px + pw / 2, py + ph / 2, LIP + PANEL_STACK / 2) * Box(pw, ph, PANEL_STACK),
         "back_plate": slab(BACK_PLATE, T_READ - BACK, T_READ),
-        "board": Pos(147.5, (8 + 128) / 2, 4.1) * Box(25, 120, 0.8),
-        # the drawn 25 mm cell clashes with the rounded grip back; 21 mm is the widest 4 mm cell that fits
-        "battery": Pos(147.0, 97, 6.8) * Box(21, 140, 4.0),
+        "board": slab(offset(O, -SKIN - 0.2) & rect(BOARD_X[0], BOARD_Y[0], BOARD_X[1] - BOARD_X[0],
+                                                     BOARD_Y[1] - BOARD_Y[0])
+                      - rect(USB_X - 4.6, 175.0, 9.2, 10), b0, b1),            # mid-mount USB-C cutout
+        "module": box(MODULE[0], MODULE[1], b1, MODULE[2], MODULE[3], MODULE[4]),
+        # widest 4 mm cell that clears the rounded grip back is 21 mm
+        "battery": box(bx - bw / 2, by, b1 + 0.3, bw, bl, bt),
+        "key_switches": sum((box(KEY_CX - 2, ky - 1.5, b0 - 1.7, 4, 3, 1.7) for ky in KEY_YS[1:]),
+                            box(KEY_CX - 2, KEY_YS[0] - 1.5, b0 - 1.7, 4, 3, 1.7)),
+        "menu_switch": box(156.8, 90.0, b0 - 1.4, 3.5, 4.0, 1.4),          # side push, outer edge
+        "power_switch": box(156.8, POWER_Y - 2.0, b0 - 1.4, 3.5, 4.0, 1.4),  # side push, outer edge
+        "usb_c": box(USB_X - 4.47, 175.3, b0 + 0.4 - 1.63, 8.94, 7.35, 3.26),   # mid-mount
+        "fh12_40": box(135.0, 148.0, b0 - 2.0, 5.5, 25.6, 2.0),           # panel FFC enters from -x
     }
 
 
