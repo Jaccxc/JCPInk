@@ -178,6 +178,16 @@ Taiwan import rules:
 - Since 2026-03-01, personal express imports must be pre-confirmed in the EZ WAY app (R [S32]).
 - So one ED078KC1 or one B-grade KH7 stays under the threshold. A new KH7 (NT$2,638) does not: expect 5% business tax plus duty at a rate we don't know (E).
 
+### 7.1 7" alternative checked (2026-12-12)
+
+| Panel | Type | AliExpress single unit | Notes |
+|---|---|---|---|
+| EC070KH2 | 7" Kaleido 3, 1264×1680 | NT$4,206 (one seller, Kobo Libra Colour repair part) | Touch + front light per E Ink; pinout, pin count and EPDiy support unknown |
+| ED070KC4 | 7" Carta 1200/1300, 1680×1264 | NT$2,477 | Kobo Libra 2 panel; bare; pinout unknown |
+
+**Conclusion:** 7" costs more than 7.8" per panel (KH7 NT$2,640–3,150, ED078KC1 bare NT$890). 7.8" panels are widely resold as surplus; 7" panels appear only as low-volume repair parts. EPDiy ships no 7" display definition, and only ED078KC1 is tested on V7. Stay at 7.8".
+Sources: https://www.aliexpress.com/w/wholesale-EC070KH2.html · https://www.aliexpress.com/item/1005012025793551.html · https://www.eink.com/product/detail/EC070KH2 · https://www.eink.com/product/detail/ED070KC4
+
 ## 8. Recommendation (ranked)
 
 | Rank | Buy | Why | Listing |
