@@ -17,10 +17,10 @@ Axes follow the drawing:
 
 | File | Qty | Material | Print orientation | Mass |
 |---|---|---|---|---|
-| `front_frame.stl` | 1 | Stiff (see [print-materials](../../docs/research/print-materials.md)) | Front face down on a smooth or textured PEI plate. No supports: the 0.8 mm lip is the first layers. | 22.2 g |
-| `grip_cover_petg.stl` + `grip_cover_tpu.stl` | 1 | Dual material: rigid core plus 0.6 mm TPU skin. Load both STLs as one object with two parts. | Upright, long edge along Z. The top end wall bridges about 25 mm. | 14.1 g |
-| `key_cap.stl` | 2 | Rigid | Ridge face up, flange on the bed. Fit the lower key turned 180°. | <1 g |
-| `small_cap.stl` | 2 | Rigid | Face up | <1 g |
+| `front_frame.stl` | 1 | PETG, matte if possible. PETG-CF is stiffer but must stay ≥ 10 mm from the antenna, which sits under this frame in concept B ([print-materials](../../docs/research/print-materials.md)) | Front face down on a smooth or textured PEI plate. No supports: the 0.8 mm lip is the first layers. | 22.2 g |
+| `grip_cover_petg.stl` + `grip_cover_tpu.stl` | 1 | Dual material: PETG core plus 0.6 mm TPU skin. Load both STLs as one object with two parts. | Upright, long edge along Z. The top end wall bridges about 25 mm. | 14.1 g |
+| `key_cap.stl` | 2 | PETG | Ridge face up, flange on the bed. Fit the lower key turned 180°. | <1 g |
+| `small_cap.stl` | 2 | PETG | Face up | <1 g |
 | `back_plate.dxf` | 1 | 0.4 mm aluminium, laser cut, PI tape on the inside | — | 24.2 g |
 | `back_plate_print_1mm.stl` | 1 | Any | Flat | Stand-in for the aluminium plate, for fit tests only |
 
