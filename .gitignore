@@ -1,0 +1,13 @@
+# User-only notes: handoffs, price snapshots, carts, receipts. Never commit.
+docs/private/
+
+# Third-party repos cloned for research (pinned SHAs live in docs/research/open-source.md)
+vendor/
+
+# CAD / EDA backups and caches
+*.blend1
+*.blend2
+*-backups/
+*.kicad_prl
+fp-info-cache
+_autosave-*
