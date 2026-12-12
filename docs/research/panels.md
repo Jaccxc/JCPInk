@@ -191,6 +191,8 @@ Taiwan import rules:
 
 Skip DigiKey KC2 (NT$4,054, obsolete) and Waveshare (out of stock) unless the repair-market units turn out bad.
 
+**Added 2026-12-12 (reported, public E Ink doc):** E Ink's own MeeNote EVK quick-start guide for the 7.8" Kaleido **Plus** panel lists a **45P FFC** to a "Kaleido plus color EPD bridge board", a separate **12P touch FFC** and a separate **8P front-light FFC** ([Quick Start Guide - MeeNote for 7.8" Kaleido Plus (SC1452-GHA)](https://shopkits.eink.com/en/download/0223013118ay621796/Quick%20Start%20Guide%20-%20MeeNote%20for%207.8''%20Kaleido%E2%84%A2%20Plus%20ePaper%20Display%20(SC1452-GHA).pdf)). E Ink's KH7 product photo also shows three tails. So expect KH7 = main EPD tail + touch tail + front-light tail; the main tail's pin count on KH7 itself is still unknown. No public KH6/KH7 datasheet was found (web, Taobao "规格书" search, seller 墨非墨电子书 has none).
+
 ## 8.1 Open questions (need a datasheet or seller photo)
 
 | # | Question | Source to ask | Blocks |
