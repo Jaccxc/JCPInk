@@ -184,8 +184,8 @@ Taiwan import rules:
 |---|---|---|---|
 | **B/W 1** | ED078KC1 bare | Only 7.8" panel EPDiy tested on V7 (C [S4]). Plugs straight into V7's 40-pin FH12. Cheapest. Under NT$2,000 | 1005011751696198 (NT$1,451) or 1005009467939928 (NT$1,593, 30 sold) |
 | B/W 2 | ED078KC2 bare | Public datasheet with rails, timing and power sequence (C [S3]), and the same 40-pin map. Our electrical reference | 1005013272401610 (NT$1,757) |
-| **Color 1** | EC078KH7 B-grade | Low-cost sacrificial unit for FPC-tail photos, pinout signature and CFA microscopy. Only if the seller states the defect: cosmetic is fine, line or pixel defects confuse CFA mapping (E) | 1005011882986804 (NT$1,499) |
-| Color 2 | EC078KH7 new | After B/W bring-up works and the seller has photographed every tail and label | 1005009748811879 (NT$2,638) |
+| ~~Color 1~~ | ~~EC078KH7 B-grade~~ | **Dropped 2026-12-12: no sacrificial units, buy new.** Low-cost sacrificial unit for FPC-tail photos, pinout signature and CFA microscopy. Only if the seller states the defect: cosmetic is fine, line or pixel defects confuse CFA mapping (E) | 1005011882986804 (NT$1,499) |
+| **Color 1** | EC078KH7 new | Primary panel (color is the main product). Bought together with ED078KC1; KC1 brings up the V7 board first and is the reference for unpowered pin-by-pin checks of KH7 | 1005009748811879 (NT$2,638) |
 | Skip | EC078KH6 | One listing at 2.2× the KH7 price, glossy PET surface, same unknowns (R/C) | — |
 | Side track | ED078KH3 or ED078KH1 "with backlight + touch" | Cheapest laminated FL + touch stack to reverse-engineer. The Aura One has warm + cold light: KOReader drives LM3630A "white" and "red" channels (R [S14]) | 1005012072228604 (NT$1,387), 1005005681554767 (NT$2,089) |
 

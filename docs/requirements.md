@@ -10,7 +10,7 @@ Evidence labels used across docs: **confirmed** (datasheet / measured / built), 
 | Thin & light | Primary goal. Track reading-area thickness, max thickness, mass and grip torque separately |
 | Page turn | Physical Prev/Next keys, usable offline and without touch |
 | Pen / handwriting | Out of scope — no stylus, no EMR/MPP digitizer |
-| Color | Kaleido 3 is the preferred research direction; B/W ED078KC1 is the fallback / control group |
+| Color | **Decided 2026-12-12: color is the main product.** Kaleido 3 EC078KH7 is the primary panel; B/W ED078KC1 is the known-good bring-up reference and fallback. Color has to win on mass (≤ 200 g vs. ≥ 265 g retail) and thinness, not price |
 | OS | No Android. Compare ESP32-S3 + RTOS vs. lightweight Linux |
 | Architecture | Offline-first; self-hosted server (PC/NAS) adds library, conversion, sync |
 | Build | Self-designed PCB (KiCad), 3D-printed / mixed-material enclosure |
@@ -20,7 +20,6 @@ Evidence labels used across docs: **confirmed** (datasheet / measured / built), 
 
 | Item | Notes |
 |---|---|
-| Color vs. B/W priority | Depends on panel sourcing + waveform availability |
 | Warm/cold front light | Strongly recommended for night reading |
 | Capacitive touch | Helps library / highlights / dictionary; not a pen |
 | IMU gestures | Exploratory, never the only input; off by default for risky gestures |
@@ -29,7 +28,7 @@ Evidence labels used across docs: **confirmed** (datasheet / measured / built), 
 
 ## Go / no-go gates
 
-1. No usable waveform / spec for the 7.8" color panel → ship B/W MVP, keep color as a side track.
+1. No public KH7 datasheet exists, so its pinout and rails are verified unpowered against ED078KC1 (panels.md §9) before first power-up. If that can't be done safely, or color is unusable with a borrowed waveform → ship B/W MVP, keep color as a side track.
 2. ESP32-S3 too slow / short on RAM → measure server pre-render + cache first, then consider Linux SoM (not Android).
 3. Flat slab fails grip / stiffness tests → asymmetric grip.
 4. IMU false triggers or idle drain → demote to optional (orientation / double-tap only).
