@@ -2,7 +2,7 @@
 
 Parametric build123d model of concept B, the asymmetric right-hand grip. It follows the design canvas "JCPInk 外觀概念 v0.1": the B drawings, the stack-up and the parts split.
 
-**Change from the canvas:** the page keys moved down. The user holds the reader from the bottom-right corner and turns pages with the right thumb, so the centre of the key pair is now 1/3 of the height up from the bottom, at y = 122.7 mm from the top edge. The canvas had it at mid-height, y = 92. Key centres are now y 109.7 and 135.7.
+**Change from the canvas:** the page keys are Kobo-style raised bars: 7 × 22 mm, 1.2 mm proud of the front face, with a rounded top edge. They stay at mid-height, centred on y 92, with key centres at y 78 and 106 and a 6 mm gap between them. The IMU flips the UI for left-hand use, so the device stays the same after a 180° turn. (A version with the keys 1/3 from the bottom was tried and dropped on 2026-12-12.)
 
 **Second change:** the back is printed, not aluminium (user decision, 2026-12-12). It is a 1.4 mm PETG plate with about the bending stiffness of the canvas's 0.4 mm aluminium. The reading area is 6.0 mm thick instead of 5.0, and the enclosure weighs about 16 g more.
 
@@ -21,7 +21,7 @@ Axes follow the drawing:
 |---|---|---|---|---|
 | `front_frame.stl` | 1 | PETG, matte if possible. PETG-CF is stiffer but must stay ≥ 10 mm from the antenna, which sits under this frame in concept B ([print-materials](../../docs/research/print-materials.md)) | Front face down on a smooth or textured PEI plate. No supports: the 0.8 mm lip is the first layers. | 22.8 g |
 | `grip_cover_petg.stl` + `grip_cover_tpu.stl` | 1 | Dual material: PETG core plus 0.6 mm TPU skin. Load both STLs as one object with two parts. | Upright, long edge along Z. The top end wall bridges about 25 mm. | 13.8 g |
-| `key_cap.stl` | 2 | PETG | Ridge face up, flange on the bed. Fit the lower key turned 180°. | <1 g |
+| `key_cap.stl` | 2 | PETG | Flange on the bed, rounded bar up. The same cap fits both keys. | <1 g |
 | `small_cap.stl` | 2 | PETG | Face up | <1 g |
 | `back_plate.stl` | 1 | PETG, 100 % solid (1.4 mm is all perimeters and top/bottom layers) | Outer face down on a textured PEI plate. Glue it to the frame ledge all round so the two act as one stiff section. | 39.9 g |
 
@@ -42,9 +42,7 @@ Renders are in `renders/`.
 
 ## Differences from the canvas, and why
 
-1. **Keys at 1/3 height:** user request.
-   - The device is no longer the same after a 180° turn. In left-hand mode the keys sit 1/3 from the top.
-   - The board has to reach y ≈ 153 to carry the key switches. The canvas's board is 25 × 120 and ends at y 128, so the board model is now 25 × 145. The alternative is to put the switches on a small flex.
+1. **Raised bar keys:** user request, Kobo style. They replace the canvas's 10 × 16 near-flush keys and their end ridges. Each bar has one switch under its centre, so pressing an end tilts it a little inside the 0.15 mm clearance.
 2. **Battery at most 21 mm wide:** the canvas's 25 × 140 × 4.0 cell runs into the rounded grip back, about 230 mm³ of overlap. The widest 4 mm cell that fits is 21 mm. That is 84 % of the canvas volume and about 73 % of the original 3 × 60 × 90 cell. Either source a 21 mm cell or make the grip back flatter.
 3. **Locating mark between the keys:** a 0.4 mm groove instead of a raised ridge. The frame prints face down, so a raised ridge on the front face can't be printed.
 4. **End screws at x 152, not 156:** the R13 corner starts at x 149, so at x 156 the screw head would sit on the curve.

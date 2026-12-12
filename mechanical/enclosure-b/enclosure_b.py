@@ -1,8 +1,9 @@
 """Concept B (asymmetric right-hand grip) enclosure, v0.1 fit prototype.
 
 Geometry follows the design canvas "JCPInk 外觀概念 v0.1" (B drawings, stack-up,
-parts), with one change from the user (2026-12-12): the page keys sit at 1/3 of
-the height from the bottom, under the right thumb of a bottom-right grip.
+parts), with changes from the user (2026-12-12): Kobo-style raised bar keys at
+mid-height (the IMU flips the UI for left-hand use, so the device stays
+180-degree symmetric), and a printed PETG back instead of aluminium.
 
 Axes are the drawing's: X right from the front-left edge, Y down from the top
 edge, Z into the device (front face z = 0). Right-handed, so nothing is mirrored.
@@ -30,9 +31,10 @@ GRIP_X0 = 121.0                        # grip cover starts here (tongue over the
 CLR = 0.2                              # panel pocket clearance per side
 FPC_X = (28.0, 102.0)                  # panel tails fold to the back here (unconfirmed)
 
-KEY_CY = H - H / 3                     # 122.7: key pair centre, 1/3 from the bottom
-KEY_CX, KEY_PITCH = 146.0, 26.0
-KEY_W, KEY_H, KEY_R, KEY_CLR = 10.0, 16.0, 4.2, 0.15
+KEY_CY = H / 2                         # key pair centre at mid-height: symmetric under a 180° turn
+KEY_CX, KEY_PITCH = 146.0, 28.0
+KEY_W, KEY_H, KEY_R, KEY_CLR = 7.0, 22.0, 3.4, 0.15   # Kobo-style bar, 6 mm gap between the two
+KEY_PROUD = 1.2                        # bar stands this far proud of the front face
 SMALL = (7.8, 2.4)                     # power / menu cap face
 SCREW_X, SCREW_Z = 152.0, 2.2          # M2 self-tapping along Y, one per grip end; x 152 keeps the
                                        # head on the flat end face (R13 corner starts at x 149)
@@ -142,12 +144,11 @@ def grip_cover():
 
 
 def key_cap():
-    """Page key, local origin at the cap centre, front face at z = -0.4.
-    Ridge at the -y end: the upper key as is, the lower one turned 180°."""
-    cap = slab(RectangleRounded(KEY_W, KEY_H, KEY_R), -0.4, SKIN)
+    """Kobo-style raised bar page key, local origin at the cap centre. Same cap for both keys."""
+    cap = slab(RectangleRounded(KEY_W, KEY_H, KEY_R), -KEY_PROUD, SKIN)
+    cap = fillet(cap.edges().group_by(Axis.Z)[0], 0.8)       # rounded top edge
     cap += slab(RectangleRounded(KEY_W + 1.6, KEY_H + 1.6, KEY_R + 0.8), SKIN, SKIN + 0.5)
     cap += Pos(0, 0, SKIN + 0.5) * Cylinder(1.0, 0.3, align=(Align.CENTER, Align.CENTER, Align.MIN))
-    cap += Pos(0, -(KEY_H / 2 - 2.6), -0.55) * Box(6, 0.8, 0.3)
     return cap
 
 
@@ -164,7 +165,7 @@ def dummies():
     return {
         "panel": Pos(px + pw / 2, py + ph / 2, LIP + PANEL_STACK / 2) * Box(pw, ph, PANEL_STACK),
         "back_plate": slab(BACK_PLATE, T_READ - BACK, T_READ),
-        "board": Pos(147.5, (8 + 153) / 2, 4.1) * Box(25, 145, 0.8),     # extended to reach the keys
+        "board": Pos(147.5, (8 + 128) / 2, 4.1) * Box(25, 120, 0.8),
         # the drawn 25 mm cell clashes with the rounded grip back; 21 mm is the widest 4 mm cell that fits
         "battery": Pos(147.0, 97, 6.8) * Box(21, 140, 4.0),
     }
@@ -174,14 +175,13 @@ if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
     frame = front_frame()
     core, skin = grip_cover()
-    caps = [Pos(KEY_CX, ky, 0) * (key_cap() if i == 0 else Rot(0, 0, 180) * key_cap())
-            for i, ky in enumerate(KEY_YS)]
+    caps = [Pos(KEY_CX, ky, 0) * key_cap() for ky in KEY_YS]
     d = dummies()
 
     bb = (frame + core + skin).bounding_box()
     assert abs(bb.size.X - W) < 0.01 and abs(bb.size.Y - H) < 0.01, bb
     assert abs(bb.max.Z - T_GRIP) < 0.01, bb
-    assert abs(KEY_CY - 122.67) < 0.01
+    assert KEY_CY == 92.0 and KEY_YS == (78.0, 106.0)
     printed = {"frame": frame, "cover_core": core, "cover_skin": skin, "key_0": caps[0], "key_1": caps[1]}
     clashes = {}
     names = list(printed) + list(d)
