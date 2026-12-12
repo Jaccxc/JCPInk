@@ -1,0 +1,4613 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\projects\jacc\JCPInk\hardware\mainboard-v1\mainboard-v1.kicad_sch</source>
+    <date>2026-12-12T23:10:53</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>JCPInk mainboard V1</title>
+        <company>JCPInk (CC-BY-SA-4.0, derived from EPDiy V7)</company>
+        <rev>1.0</rev>
+        <date>2026-12-12</date>
+        <source>mainboard-v1.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="BT1">
+      <value>4025130 cell pads</value>
+      <footprint>JCPInk:BAT_PADS_2x4mm</footprint>
+      <fields>
+        <field name="Footprint">JCPInk:BAT_PADS_2x4mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="BAT_PADS" description=""/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fa0a66f9-298a-5157-9f5c-a17581b22197</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C1">
+      <value>22µ/25V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C45783</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C45783"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb44957e-8c15-5db9-9994-e058f73660f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>10µ/10V</value>
+      <footprint>JCPInk:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C19702</field>
+        <field name="Footprint">JCPInk:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C19702"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2225b291-b495-5174-9ddc-2cbef2cbd8a4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100n</value>
+      <footprint>JCPInk:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">JCPInk:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d3881b89-8e92-5bb0-adcb-99d33c8431df</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100n</value>
+      <footprint>JCPInk:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">JCPInk:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4b5d6cba-2ca7-5894-8539-12ae69e7474a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>1µ</value>
+      <footprint>JCPInk:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C52923</field>
+        <field name="Footprint">JCPInk:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C52923"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bd525ce2-d094-561d-afb9-1411e6bbc5e8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>10µ/25V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C15850</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C15850"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b6233bf6-df72-5c9a-b7e0-b80439972fad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>22µ/25V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C45783</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C45783"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9136cc86-dbb1-5084-b969-a149945a3871</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>10µ/25V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C15850</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C15850"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c6343fbd-19ec-5cc7-8021-64e3ea94101f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>10µ/25V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C15850</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C15850"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2b9981c3-9d92-5444-8f69-05629a3d09ff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>100n</value>
+      <footprint>JCPInk:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">JCPInk:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0c63369b-39b1-558e-8e7a-ea95f9b01652</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>1µ</value>
+      <footprint>JCPInk:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C52923</field>
+        <field name="Footprint">JCPInk:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C52923"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>34eb734d-4d79-5267-8ded-1468ee4ad639</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>1µ</value>
+      <footprint>JCPInk:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C52923</field>
+        <field name="Footprint">JCPInk:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C52923"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>448e9b33-d411-5464-b700-9b16322a6af8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>10µ/10V</value>
+      <footprint>JCPInk:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C19702</field>
+        <field name="Footprint">JCPInk:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C19702"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3af928d9-2be6-5edd-8ebc-51d3099201ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>100n</value>
+      <footprint>JCPInk:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">JCPInk:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9bca0574-f5fb-5afb-8617-61d16b554f26</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>100n</value>
+      <footprint>JCPInk:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">JCPInk:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d12f2415-f7b4-5343-b7f7-422007180af8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>1µ</value>
+      <footprint>JCPInk:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C52923</field>
+        <field name="Footprint">JCPInk:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C52923"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2f7d6ea8-d7ae-579e-85c1-43543175f6d2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>1µ</value>
+      <footprint>JCPInk:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C52923</field>
+        <field name="Footprint">JCPInk:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C52923"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>74927409-3b20-5f3b-8fa4-1638bf97ca63</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>10µ/10V</value>
+      <footprint>JCPInk:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C19702</field>
+        <field name="Footprint">JCPInk:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C19702"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9c152c7a-c975-570c-aa29-eec5e44e5582</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C19">
+      <value>100n</value>
+      <footprint>JCPInk:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">JCPInk:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5b4dd4d4-721d-55f7-90cf-fde28b54aff4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>4.7µ/25V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C1779</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C1779"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>be4e9f7d-79f8-5524-99a0-2b3d3b933538</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>1µ/50V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C28323</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C28323"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>114e38cc-561d-5a0b-908f-d045ccaa30ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>4.7µ/25V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C1779</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C1779"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>baaabbc6-cab7-5c2c-a0cf-e8aa094765ec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C23">
+      <value>1µ/50V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C28323</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C28323"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f757c339-8078-5eb7-ac71-0ad60726676d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C24">
+      <value>4.7µ/10V</value>
+      <footprint>JCPInk:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C23733</field>
+        <field name="Footprint">JCPInk:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C23733"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>355e8ed2-f3c3-5167-8c58-19e3925feba2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C25">
+      <value>4.7µ/10V</value>
+      <footprint>JCPInk:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C23733</field>
+        <field name="Footprint">JCPInk:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C23733"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>920a328f-c263-5474-8e62-8a8f6a010f70</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C26">
+      <value>10µ/25V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C15850</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C15850"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>678f111c-094b-5715-b3c3-fb2ee1e2dc52</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C27">
+      <value>10µ/25V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C15850</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C15850"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7e1d0313-bc97-5e4f-b1a5-ae4e574d7a57</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C28">
+      <value>100n</value>
+      <footprint>JCPInk:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="Footprint">JCPInk:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C1525"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d7cb8864-6e34-516d-846b-e1f0051f082d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C29">
+      <value>10µ/10V</value>
+      <footprint>JCPInk:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C19702</field>
+        <field name="Footprint">JCPInk:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C19702"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d1fa5987-8fff-51b4-b67c-462cc51978ab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C30">
+      <value>4.7µ/25V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C1779</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C1779"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>76dbe4b1-f1ec-581a-b2c5-8d5de98e183b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C31">
+      <value>4.7µ/25V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C1779</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C1779"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>db203aaa-e30a-59e2-b4ae-8c8cf4a8a342</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C32">
+      <value>4.7µ/25V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C1779</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C1779"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>976c19bd-3311-5317-8830-058ffa0a21c1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C33">
+      <value>4.7µ/25V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C1779</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C1779"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>48e05ef1-6dc1-5a9e-913d-6a46a886e7b7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C34">
+      <value>4.7µ/25V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C1779</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C1779"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ecf4330c-bc2e-50cd-a526-a3412062f777</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C35">
+      <value>4.7µ/25V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C1779</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C1779"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0e1d3d07-fe91-5c9c-acef-9724bdee35ab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C36">
+      <value>1µ/50V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C28323</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C28323"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>46a47cd3-8608-552c-a770-ffeaaf124b01</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C37">
+      <value>4.7µ/25V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C1779</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C1779"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a3db4d88-0ed2-57ac-aa58-7399a8a8feb0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C38">
+      <value>1µ/50V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C28323</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C28323"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>10a91c2d-54ad-576b-96d9-4a9ed2559ab4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C39">
+      <value>4.7µ/10V</value>
+      <footprint>JCPInk:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C23733</field>
+        <field name="Footprint">JCPInk:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C23733"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ac2c61c5-5a3d-597d-8ab5-a46289936ae4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C40">
+      <value>1µ</value>
+      <footprint>JCPInk:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C52923</field>
+        <field name="Footprint">JCPInk:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C52923"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f60f325b-40fb-5c24-87d9-ba479fdd4e7c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C41">
+      <value>10n/50V</value>
+      <footprint>JCPInk:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C15195</field>
+        <field name="Footprint">JCPInk:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C15195"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bda9b1fa-4b01-561e-89fc-db61c039a09c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C42">
+      <value>100n/50V</value>
+      <footprint>JCPInk:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">JCPInk:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a3c37d1e-8d98-5fd0-9a92-21abd4bf7e41</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C43">
+      <value>2.2µ/50V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C377773</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C377773"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>df6d1812-9171-5116-81d9-a0874d1535d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C44">
+      <value>1µ/50V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C28323</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C28323"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8caa4375-b3df-5bce-8fc3-7ce307e15069</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C45">
+      <value>10n/50V</value>
+      <footprint>JCPInk:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C15195</field>
+        <field name="Footprint">JCPInk:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C15195"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6034623f-93fa-5f7e-b9a9-05b20401587c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C46">
+      <value>100n/50V</value>
+      <footprint>JCPInk:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">JCPInk:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6e364674-ea6c-5ec6-be67-d524192b8a2f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C47">
+      <value>2.2µ/50V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C377773</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C377773"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>23a991f0-3076-5486-b9b7-5cf0044d961e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C48">
+      <value>1µ/50V</value>
+      <footprint>JCPInk:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C28323</field>
+        <field name="Footprint">JCPInk:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="C" description=""/>
+      <property name="LCSC" value="C28323"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4284898a-56d7-594e-bb90-ec5468e20fa0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>B5819W</value>
+      <footprint>JCPInk:D_SOD-123</footprint>
+      <fields>
+        <field name="LCSC">C8598</field>
+        <field name="Footprint">JCPInk:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="D_Schottky" description=""/>
+      <property name="LCSC" value="C8598"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>887c47b0-63a8-5bcf-ad4f-2c91b74d3781</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>B5819W</value>
+      <footprint>JCPInk:D_SOD-123</footprint>
+      <fields>
+        <field name="LCSC">C8598</field>
+        <field name="Footprint">JCPInk:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="D_Schottky" description=""/>
+      <property name="LCSC" value="C8598"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3fd70f57-4c9c-537e-9a12-35f4f5630d89</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>BAV99</value>
+      <footprint>JCPInk:SOT-23</footprint>
+      <fields>
+        <field name="LCSC">C2500</field>
+        <field name="Footprint">JCPInk:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="BAV99" description=""/>
+      <property name="LCSC" value="C2500"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e750c8d0-8658-5e7f-87ea-89674dfcd903</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>BAV99</value>
+      <footprint>JCPInk:SOT-23</footprint>
+      <fields>
+        <field name="LCSC">C2500</field>
+        <field name="Footprint">JCPInk:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="BAV99" description=""/>
+      <property name="LCSC" value="C2500"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a7b78826-fd12-5220-b257-f965a015dae6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D5">
+      <value>B5819W</value>
+      <footprint>JCPInk:D_SOD-123</footprint>
+      <fields>
+        <field name="LCSC">C8598</field>
+        <field name="Footprint">JCPInk:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="D_Schottky" description=""/>
+      <property name="LCSC" value="C8598"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a1cf9098-7e58-57ef-9649-fb07036edb52</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D6">
+      <value>B5819W</value>
+      <footprint>JCPInk:D_SOD-123</footprint>
+      <fields>
+        <field name="LCSC">C8598</field>
+        <field name="Footprint">JCPInk:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="D_Schottky" description=""/>
+      <property name="LCSC" value="C8598"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5a69aba0-4040-59ec-9432-be4cf754ba4e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>USB-C mid-mount</value>
+      <footprint>JCPInk:USB_C_HCTL_HC-TYPE-C-16P-CB1.6</footprint>
+      <fields>
+        <field name="LCSC">C2894902</field>
+        <field name="Footprint">JCPInk:USB_C_HCTL_HC-TYPE-C-16P-CB1.6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="USB_C_16P" description=""/>
+      <property name="LCSC" value="C2894902"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>de6f74ba-4901-526c-aeef-fd5949994920</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A4"/>
+            <pin num="B4"/>
+            <pin num="A5"/>
+            <pin num="B5"/>
+            <pin num="A1"/>
+            <pin num="B1"/>
+            <pin num="SH"/>
+            <pin num="A6"/>
+            <pin num="B6"/>
+            <pin num="A7"/>
+            <pin num="B7"/>
+            <pin num="A8"/>
+            <pin num="B8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>FH12-40S-0.5SH(55)</value>
+      <footprint>JCPInk:Hirose_FH12-40S-0.5SH_1x40-1MP_P0.50mm_Horizontal</footprint>
+      <fields>
+        <field name="LCSC">C202114</field>
+        <field name="Footprint">JCPInk:Hirose_FH12-40S-0.5SH_1x40-1MP_P0.50mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="FPC_40P" description=""/>
+      <property name="LCSC" value="C202114"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a4c7122f-0c9f-5a44-8719-da11d34b0dfc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="MP"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>FH34SRJ-6S-0.5SH(50)</value>
+      <footprint>JCPInk:Hirose_FH34SRJ-6S-0.5SH_1x06-1MP_P0.50mm_Horizontal</footprint>
+      <fields>
+        <field name="LCSC">C224194</field>
+        <field name="Footprint">JCPInk:Hirose_FH34SRJ-6S-0.5SH_1x06-1MP_P0.50mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="FPC_6P" description=""/>
+      <property name="LCSC" value="C224194"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9df6e509-94c4-5183-9aea-e29f0f73bb5a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="MP"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>microSD 104031-0811</value>
+      <footprint>JCPInk:microSD_HC_Molex_104031-0811</footprint>
+      <fields>
+        <field name="LCSC">C585350</field>
+        <field name="Footprint">JCPInk:microSD_HC_Molex_104031-0811</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="MICROSD" description=""/>
+      <property name="LCSC" value="C585350"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8c2e660f-edc5-52a0-9d26-2a2239e2df90</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="SH"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="5"/>
+            <pin num="3"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L1">
+      <value>4.7µH</value>
+      <footprint>JCPInk:L_Changjiang_FNR4018S</footprint>
+      <fields>
+        <field name="LCSC">C167806</field>
+        <field name="Footprint">JCPInk:L_Changjiang_FNR4018S</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="L" description=""/>
+      <property name="LCSC" value="C167806"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>05a6bdba-0a73-5a32-95ac-cbc54c8aadda</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L2">
+      <value>2.2µH</value>
+      <footprint>JCPInk:L_Changjiang_FNR4012S</footprint>
+      <fields>
+        <field name="LCSC">C167776</field>
+        <field name="Footprint">JCPInk:L_Changjiang_FNR4012S</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="L" description=""/>
+      <property name="LCSC" value="C167776"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6e0c392d-8935-5712-81b4-b85b7ebd2913</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L3">
+      <value>4.7µH</value>
+      <footprint>JCPInk:L_Changjiang_FNR4018S</footprint>
+      <fields>
+        <field name="LCSC">C167806</field>
+        <field name="Footprint">JCPInk:L_Changjiang_FNR4018S</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="L" description=""/>
+      <property name="LCSC" value="C167806"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a920ced3-9e66-5c91-a6f6-1d56756b78ae</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L4">
+      <value>4.7µH</value>
+      <footprint>JCPInk:L_Changjiang_FNR4018S</footprint>
+      <fields>
+        <field name="LCSC">C167806</field>
+        <field name="Footprint">JCPInk:L_Changjiang_FNR4018S</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="L" description=""/>
+      <property name="LCSC" value="C167806"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bd0c7132-d069-5739-ba15-bea6aa1df3eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>10k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4adbaeee-64e8-509f-a0dd-624f20e30c74</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>10k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8fc6746b-7766-5c1e-bbec-8dc1385bc516</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>5.1k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25905</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25905"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>32bb1983-4837-5ccb-8214-f4275e0c281a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>5.1k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25905</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25905"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bf0b7d5b-86a9-5879-bca9-c43a1f94ca06</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>10k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>008926cc-ce85-5a99-88cf-0b76029aac11</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>13k</value>
+      <footprint>JCPInk:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C22797</field>
+        <field name="Footprint">JCPInk:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C22797"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>39c3b1da-b466-50dd-afc3-f7e1fd4e0450</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>390</value>
+      <footprint>JCPInk:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C23151</field>
+        <field name="Footprint">JCPInk:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C23151"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4dcefb52-8d47-5a1c-b893-2affb0b010fa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>10k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>989a1d7c-88d6-5b6a-9589-4334a9c132b6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>10k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>14d8e24f-1c98-571d-8276-5caf0cd447a0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>100k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25741</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25741"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5b1ec75f-99b2-53ad-9647-46015af281eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>220k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25767</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25767"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5573d4cc-cb3b-5e32-9157-cd0ec0058bca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>100k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25741</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25741"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1272441c-c754-5c49-b794-d46ad1fa9b1a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>4.7k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25900</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25900"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2bbef874-24ac-5070-bd36-aa37cb6cd910</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>4.7k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25900</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25900"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>69b79d7d-004f-5449-80e5-b00e54f5aaae</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>10k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>929950db-9d12-5469-b30e-15c6f2f4c00c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>15k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25756</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25756"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c5ff4f50-51be-5297-8f04-e9da37c1285c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>100k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25741</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25741"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c97a5f4e-2a7e-5bea-a15b-ef8cefce82f9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>10k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9bee77e3-59f4-5181-a5ea-8a6bc3558d19</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R19">
+      <value>10k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>11c1ac8f-1f75-5e81-ba62-52d6d2f161ce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>10k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>12397ff1-48c2-5673-af40-3265eccb9f89</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>10k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5295ee07-65c9-5bd0-9392-2f2e1cef4f2d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>10k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>40ef3b27-25ec-5f79-87d7-da53513df308</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R23">
+      <value>100k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25741</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25741"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d4a5cc4e-0763-5ebe-b65e-c52b10695c8c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R24">
+      <value>100k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25741</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25741"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d895cf64-b8cf-58aa-b67f-5ee991606f23</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R25">
+      <value>100k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25741</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25741"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>edd501cd-274e-587b-908e-244194f007ba</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R26">
+      <value>22</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25092</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25092"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c6236901-056b-5b94-916a-953f5c26dda1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R27">
+      <value>100k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25741</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25741"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ba5af6b6-421a-550a-9565-b0739df1b96f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R28">
+      <value>22</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25092</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25092"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>036b5600-c4d5-5a87-86b0-2d4faa9feadd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R29">
+      <value>100k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25741</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25741"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d1600284-c9f7-5e46-a9ec-6d89390fc3b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R30">
+      <value>47k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25792</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25792"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>81a6e766-6a90-52ea-a35d-4580a1645319</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R31">
+      <value>47k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25792</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25792"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>31ed0607-5e4e-556f-a5f3-9785e022ed03</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R32">
+      <value>100k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25741</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25741"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>21e565ec-560e-5df1-a7bd-ea761216203c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R33">
+      <value>47k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25792</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25792"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>12f1bb31-f5bb-5a38-9fc0-0d2e88e262d7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R34">
+      <value>1M</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C26083</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C26083"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2003fda4-8772-52c2-aeea-415bf088255d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R35">
+      <value>51k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25794</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25794"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2ec78df9-ab9f-5fc2-9014-88532ddf707f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R36">
+      <value>47k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25792</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25792"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a370a43c-2adf-5b92-a86c-6bc2a93f7498</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R37">
+      <value>1M</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C26083</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C26083"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9c120023-4d77-57bb-a0aa-6981ecddc636</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R38">
+      <value>47k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25792</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25792"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>55f257c3-0b83-50f7-99dd-f9ca0ef5aaa5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R39">
+      <value>43k</value>
+      <footprint>JCPInk:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C23172</field>
+        <field name="Footprint">JCPInk:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C23172"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>598aacf3-ab94-5855-92d2-1662d1bc3eae</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R40">
+      <value>10k</value>
+      <footprint>JCPInk:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C25804</field>
+        <field name="Footprint">JCPInk:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25804"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a3f4d3bd-d410-576a-826d-f25c317cda0e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R41">
+      <value>10k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6855afbe-2240-519b-8dca-fdee50807020</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R42">
+      <value>10k</value>
+      <footprint>JCPInk:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C25744</field>
+        <field name="Footprint">JCPInk:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="R" description=""/>
+      <property name="LCSC" value="C25744"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ab1fa59b-741f-5d88-8fcc-1cf16c517e45</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>POWER</value>
+      <footprint>JCPInk:SW_SPST_EVQP7A</footprint>
+      <fields>
+        <field name="LCSC">C79167</field>
+        <field name="Footprint">JCPInk:SW_SPST_EVQP7A</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="SW_PUSH" description=""/>
+      <property name="LCSC" value="C79167"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>02cdf1bf-ad16-5df7-bb6f-7b4372e1ba26</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>MENU</value>
+      <footprint>JCPInk:SW_SPST_EVQP7A</footprint>
+      <fields>
+        <field name="LCSC">C79167</field>
+        <field name="Footprint">JCPInk:SW_SPST_EVQP7A</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="SW_PUSH" description=""/>
+      <property name="LCSC" value="C79167"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>993ed4a5-15ad-5c25-a8a2-20c3ba5005cf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW3">
+      <value>PAGE_UP</value>
+      <footprint>JCPInk:SW_Push_1P1T_XKB_TS-1187A</footprint>
+      <fields>
+        <field name="LCSC">C318884</field>
+        <field name="Footprint">JCPInk:SW_Push_1P1T_XKB_TS-1187A</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="SW_PUSH" description=""/>
+      <property name="LCSC" value="C318884"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0a5e285f-903c-5600-b706-b0731b0502d2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW4">
+      <value>PAGE_DOWN</value>
+      <footprint>JCPInk:SW_Push_1P1T_XKB_TS-1187A</footprint>
+      <fields>
+        <field name="LCSC">C318884</field>
+        <field name="Footprint">JCPInk:SW_Push_1P1T_XKB_TS-1187A</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="SW_PUSH" description=""/>
+      <property name="LCSC" value="C318884"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>635032f5-c50b-5614-aa47-fbbd74eb30ec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>VGH</value>
+      <footprint>JCPInk:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">JCPInk:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="TP" description=""/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9bcb60d8-d944-5f19-a1db-dafbbe527d82</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>VGL</value>
+      <footprint>JCPInk:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">JCPInk:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="TP" description=""/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ccb43bef-de6f-539f-9916-fea80cd6ef46</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>VPOS</value>
+      <footprint>JCPInk:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">JCPInk:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="TP" description=""/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fa1f856b-d1d7-592a-8e50-7d100e913de8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>VNEG</value>
+      <footprint>JCPInk:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">JCPInk:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="TP" description=""/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7ad175c8-0140-5bdb-8a08-3229d08101e2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>VCOM</value>
+      <footprint>JCPInk:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">JCPInk:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="TP" description=""/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>62b30e47-39ce-5c9b-8e37-a8fdd516201e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>3V3</value>
+      <footprint>JCPInk:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">JCPInk:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="TP" description=""/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bde60f33-fc0e-5cd8-ae6d-71c387865321</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP7">
+      <value>VSYS</value>
+      <footprint>JCPInk:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">JCPInk:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="TP" description=""/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>af4c3802-39b8-5945-bc24-e57940914752</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP8">
+      <value>GND</value>
+      <footprint>JCPInk:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">JCPInk:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="TP" description=""/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f490b324-6e0a-54cf-a544-0be75bece8e4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP9">
+      <value>EN</value>
+      <footprint>JCPInk:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">JCPInk:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="TP" description=""/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ca70080e-faaf-56d2-ba8e-52517cefebbf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP10">
+      <value>FLW_A</value>
+      <footprint>JCPInk:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">JCPInk:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="TP" description=""/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>14d6c3d4-70a9-58ce-a228-06ebd8a559d7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP11">
+      <value>FLW_K</value>
+      <footprint>JCPInk:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">JCPInk:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="TP" description=""/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d4be13b7-f3eb-50cb-a86f-e36498da65dd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP12">
+      <value>FLC_A</value>
+      <footprint>JCPInk:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">JCPInk:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="TP" description=""/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7dc6be1c-d1eb-5c24-ad8b-475a7f693e99</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP13">
+      <value>FLC_K</value>
+      <footprint>JCPInk:TestPoint_Pad_D1.0mm</footprint>
+      <fields>
+        <field name="Footprint">JCPInk:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="TP" description=""/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>491b7736-499b-5e85-b217-b575cc3062ad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>ESP32-S3-WROOM-1-N16R8</value>
+      <footprint>JCPInk:ESP32-S3-WROOM-1</footprint>
+      <fields>
+        <field name="LCSC">C2913202</field>
+        <field name="Footprint">JCPInk:ESP32-S3-WROOM-1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="ESP32-S3-WROOM-1" description=""/>
+      <property name="LCSC" value="C2913202"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>584232c5-6a50-50dd-86e4-059e9038295d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="41"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>TPS651851RSLR</value>
+      <footprint>JCPInk:TPS651851RSLR</footprint>
+      <fields>
+        <field name="LCSC">C702311</field>
+        <field name="Footprint">JCPInk:TPS651851RSLR</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="TPS651851" description=""/>
+      <property name="LCSC" value="C702311"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8cd3925c-d8d2-578c-a777-46edb757139b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="41"/>
+            <pin num="42"/>
+            <pin num="43"/>
+            <pin num="44"/>
+            <pin num="45"/>
+            <pin num="46"/>
+            <pin num="47"/>
+            <pin num="48"/>
+            <pin num="49"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>PCA9535PW</value>
+      <footprint>JCPInk:TSSOP-24_4.4x7.8mm_P0.65mm</footprint>
+      <fields>
+        <field name="LCSC">C255606</field>
+        <field name="Footprint">JCPInk:TSSOP-24_4.4x7.8mm_P0.65mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="PCA9535" description=""/>
+      <property name="LCSC" value="C255606"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>53454194-f960-5e97-8e33-676faa75be87</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="24"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="1"/>
+            <pin num="21"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="12"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>BQ25185DLHR</value>
+      <footprint>JCPInk:TI_WSON-10_DLH_2x2mm_P0.4mm</footprint>
+      <fields>
+        <field name="LCSC">C19725033</field>
+        <field name="Footprint">JCPInk:TI_WSON-10_DLH_2x2mm_P0.4mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="BQ25185" description=""/>
+      <property name="LCSC" value="C19725033"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>815cc1a7-0b8f-5dc7-ac45-6e027343beff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="10"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="5"/>
+            <pin num="11"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="9"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>RT9080-33GJ5</value>
+      <footprint>JCPInk:TSOT-23-5</footprint>
+      <fields>
+        <field name="LCSC">C841192</field>
+        <field name="Footprint">JCPInk:TSOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="RT9080" description=""/>
+      <property name="LCSC" value="C841192"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d3ff279f-5fa9-54ce-80b9-c0f684dab171</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>MAX17048G+T10</value>
+      <footprint>JCPInk:DFN-8-1EP_2x2mm_P0.5mm_EP0.9x1.3mm</footprint>
+      <fields>
+        <field name="LCSC">C2682616</field>
+        <field name="Footprint">JCPInk:DFN-8-1EP_2x2mm_P0.5mm_EP0.9x1.3mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="MAX17048" description=""/>
+      <property name="LCSC" value="C2682616"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0634c197-3242-5d33-94c3-7dc34691b480</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="6"/>
+            <pin num="4"/>
+            <pin num="9"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U7">
+      <value>LIS2DW12TR</value>
+      <footprint>JCPInk:LGA-12_2x2mm_P0.5mm</footprint>
+      <fields>
+        <field name="LCSC">C189624</field>
+        <field name="Footprint">JCPInk:LGA-12_2x2mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="LIS2DW12" description=""/>
+      <property name="LCSC" value="C189624"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>99d3e889-fc6f-526d-9a12-2f9229dd5d39</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="5"/>
+            <pin num="1"/>
+            <pin num="4"/>
+            <pin num="12"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U8">
+      <value>SY6280AAC</value>
+      <footprint>JCPInk:SOT-23-5</footprint>
+      <fields>
+        <field name="LCSC">C55136</field>
+        <field name="Footprint">JCPInk:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="SY6280" description=""/>
+      <property name="LCSC" value="C55136"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2216eadf-4834-5aa4-b759-f202591cc996</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="5"/>
+            <pin num="4"/>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U9">
+      <value>USBLC6-2SC6</value>
+      <footprint>JCPInk:SOT-23-6</footprint>
+      <fields>
+        <field name="LCSC">C7519</field>
+        <field name="Footprint">JCPInk:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="USBLC6-2SC6" description=""/>
+      <property name="LCSC" value="C7519"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>91247ae1-e9b2-5f60-866d-604adbc60b16</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U10">
+      <value>RY3730</value>
+      <footprint>JCPInk:SOT-23-6</footprint>
+      <fields>
+        <field name="LCSC">C370887</field>
+        <field name="Footprint">JCPInk:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="RY3730" description=""/>
+      <property name="LCSC" value="C370887"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0a3b2287-ab0b-54a8-b4d7-6a56504fcca1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="6"/>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="5"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U11">
+      <value>RY3730</value>
+      <footprint>JCPInk:SOT-23-6</footprint>
+      <fields>
+        <field name="LCSC">C370887</field>
+        <field name="Footprint">JCPInk:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JCPInk" part="RY3730" description=""/>
+      <property name="LCSC" value="C370887"/>
+      <property name="Sheetname" value="mainboard-v1"/>
+      <property name="Sheetfile" value="mainboard-v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>224eecd9-469d-5834-91fc-fe1e299b424e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="6"/>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="5"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="JCPInk" part="BAT_PADS">
+      <fields>
+        <field name="Reference">BT</field>
+        <field name="Value">BAT_PADS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="BAV99">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">BAV99</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="K2" type="passive"/>
+        <pin num="3" name="K1/A2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="BQ25185">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BQ25185</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SYS" type="power_out"/>
+        <pin num="2" name="BAT" type="passive"/>
+        <pin num="3" name="STAT2" type="open_collector"/>
+        <pin num="4" name="~{CE}" type="passive"/>
+        <pin num="5" name="GND" type="power_in"/>
+        <pin num="6" name="TS/MR" type="passive"/>
+        <pin num="7" name="ILIM/VSET" type="passive"/>
+        <pin num="8" name="ISET" type="passive"/>
+        <pin num="9" name="STAT1" type="open_collector"/>
+        <pin num="10" name="IN" type="power_in"/>
+        <pin num="11" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="D_Schottky">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Schottky</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="ESP32-S3-WROOM-1">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ESP32-S3-WROOM-1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="3V3" type="power_in"/>
+        <pin num="3" name="EN" type="bidirectional"/>
+        <pin num="4" name="IO4" type="bidirectional"/>
+        <pin num="5" name="IO5" type="bidirectional"/>
+        <pin num="6" name="IO6" type="bidirectional"/>
+        <pin num="7" name="IO7" type="bidirectional"/>
+        <pin num="8" name="IO15" type="bidirectional"/>
+        <pin num="9" name="IO16" type="bidirectional"/>
+        <pin num="10" name="IO17" type="bidirectional"/>
+        <pin num="11" name="IO18" type="bidirectional"/>
+        <pin num="12" name="IO8" type="bidirectional"/>
+        <pin num="13" name="IO19/USB_D-" type="bidirectional"/>
+        <pin num="14" name="IO20/USB_D+" type="bidirectional"/>
+        <pin num="15" name="IO3" type="bidirectional"/>
+        <pin num="16" name="IO46" type="bidirectional"/>
+        <pin num="17" name="IO9" type="bidirectional"/>
+        <pin num="18" name="IO10" type="bidirectional"/>
+        <pin num="19" name="IO11" type="bidirectional"/>
+        <pin num="20" name="IO12" type="bidirectional"/>
+        <pin num="21" name="IO13" type="bidirectional"/>
+        <pin num="22" name="IO14" type="bidirectional"/>
+        <pin num="23" name="IO21" type="bidirectional"/>
+        <pin num="24" name="IO47" type="bidirectional"/>
+        <pin num="25" name="IO48" type="bidirectional"/>
+        <pin num="26" name="IO45" type="bidirectional"/>
+        <pin num="27" name="IO0/BOOT" type="bidirectional"/>
+        <pin num="28" name="IO35" type="no_connect"/>
+        <pin num="29" name="IO36" type="no_connect"/>
+        <pin num="30" name="IO37" type="no_connect"/>
+        <pin num="31" name="IO38" type="bidirectional"/>
+        <pin num="32" name="IO39" type="bidirectional"/>
+        <pin num="33" name="IO40" type="bidirectional"/>
+        <pin num="34" name="IO41" type="bidirectional"/>
+        <pin num="35" name="IO42" type="bidirectional"/>
+        <pin num="36" name="RXD0/IO44" type="bidirectional"/>
+        <pin num="37" name="TXD0/IO43" type="bidirectional"/>
+        <pin num="38" name="IO2" type="bidirectional"/>
+        <pin num="39" name="IO1" type="bidirectional"/>
+        <pin num="40" name="GND" type="power_in"/>
+        <pin num="41" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="FPC_40P">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">FPC_40P</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VGL" type="passive"/>
+        <pin num="2" name="NC" type="no_connect"/>
+        <pin num="3" name="VGH" type="passive"/>
+        <pin num="4" name="NC" type="no_connect"/>
+        <pin num="5" name="VDD" type="passive"/>
+        <pin num="6" name="MODE" type="passive"/>
+        <pin num="7" name="CKV" type="passive"/>
+        <pin num="8" name="SPV" type="passive"/>
+        <pin num="9" name="VSS" type="passive"/>
+        <pin num="10" name="VCOM" type="passive"/>
+        <pin num="11" name="VDD" type="passive"/>
+        <pin num="12" name="VSS" type="passive"/>
+        <pin num="13" name="XCL" type="passive"/>
+        <pin num="14" name="D0" type="passive"/>
+        <pin num="15" name="D1" type="passive"/>
+        <pin num="16" name="D2" type="passive"/>
+        <pin num="17" name="D3" type="passive"/>
+        <pin num="18" name="D4" type="passive"/>
+        <pin num="19" name="D5" type="passive"/>
+        <pin num="20" name="D6" type="passive"/>
+        <pin num="21" name="D7" type="passive"/>
+        <pin num="22" name="VSS" type="passive"/>
+        <pin num="23" name="D8" type="passive"/>
+        <pin num="24" name="D9" type="passive"/>
+        <pin num="25" name="D10" type="passive"/>
+        <pin num="26" name="D11" type="passive"/>
+        <pin num="27" name="D12" type="passive"/>
+        <pin num="28" name="D13" type="passive"/>
+        <pin num="29" name="D14" type="passive"/>
+        <pin num="30" name="D15" type="passive"/>
+        <pin num="31" name="XSTL" type="passive"/>
+        <pin num="32" name="XLE" type="passive"/>
+        <pin num="33" name="XOE" type="passive"/>
+        <pin num="34" name="TEST" type="passive"/>
+        <pin num="35" name="NC" type="no_connect"/>
+        <pin num="36" name="VPOS" type="passive"/>
+        <pin num="37" name="NC" type="no_connect"/>
+        <pin num="38" name="VNEG" type="passive"/>
+        <pin num="39" name="NC" type="no_connect"/>
+        <pin num="40" name="BORDER" type="no_connect"/>
+        <pin num="MP" name="MP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="FPC_6P">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">FPC_6P</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="W_A" type="passive"/>
+        <pin num="2" name="W_A" type="passive"/>
+        <pin num="3" name="C_A" type="passive"/>
+        <pin num="4" name="C_K" type="passive"/>
+        <pin num="5" name="W_K" type="passive"/>
+        <pin num="6" name="W_K" type="passive"/>
+        <pin num="MP" name="MP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="L">
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="LIS2DW12">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LIS2DW12</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SCL" type="bidirectional"/>
+        <pin num="2" name="CS" type="passive"/>
+        <pin num="3" name="SDO/SA0" type="passive"/>
+        <pin num="4" name="SDA" type="bidirectional"/>
+        <pin num="5" name="NC" type="passive"/>
+        <pin num="6" name="GND" type="power_in"/>
+        <pin num="7" name="RES" type="passive"/>
+        <pin num="8" name="GND" type="power_in"/>
+        <pin num="9" name="VDD" type="power_in"/>
+        <pin num="10" name="VDD_IO" type="power_in"/>
+        <pin num="11" name="INT2" type="no_connect"/>
+        <pin num="12" name="INT1" type="bidirectional"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="MAX17048">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">MAX17048</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CTG" type="passive"/>
+        <pin num="2" name="CELL" type="passive"/>
+        <pin num="3" name="VDD" type="power_in"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="~{ALRT}" type="open_collector"/>
+        <pin num="6" name="QSTRT" type="passive"/>
+        <pin num="7" name="SCL" type="bidirectional"/>
+        <pin num="8" name="SDA" type="bidirectional"/>
+        <pin num="9" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="MICROSD">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">MICROSD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="DAT2" type="passive"/>
+        <pin num="2" name="DAT3/CD" type="passive"/>
+        <pin num="3" name="CMD" type="passive"/>
+        <pin num="4" name="VDD" type="power_in"/>
+        <pin num="5" name="CLK" type="passive"/>
+        <pin num="6" name="VSS" type="power_in"/>
+        <pin num="7" name="DAT0" type="passive"/>
+        <pin num="8" name="DAT1" type="passive"/>
+        <pin num="9" name="DET_A" type="no_connect"/>
+        <pin num="10" name="DET_B" type="no_connect"/>
+        <pin num="SH" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="PCA9535">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">PCA9535</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="~{INT}" type="open_collector"/>
+        <pin num="2" name="A1" type="passive"/>
+        <pin num="3" name="A2" type="passive"/>
+        <pin num="4" name="IO0_0" type="bidirectional"/>
+        <pin num="5" name="IO0_1" type="bidirectional"/>
+        <pin num="6" name="IO0_2" type="bidirectional"/>
+        <pin num="7" name="IO0_3" type="bidirectional"/>
+        <pin num="8" name="IO0_4" type="bidirectional"/>
+        <pin num="9" name="IO0_5" type="bidirectional"/>
+        <pin num="10" name="IO0_6" type="bidirectional"/>
+        <pin num="11" name="IO0_7" type="bidirectional"/>
+        <pin num="12" name="VSS" type="power_in"/>
+        <pin num="13" name="IO1_0" type="bidirectional"/>
+        <pin num="14" name="IO1_1" type="bidirectional"/>
+        <pin num="15" name="IO1_2" type="no_connect"/>
+        <pin num="16" name="IO1_3" type="bidirectional"/>
+        <pin num="17" name="IO1_4" type="bidirectional"/>
+        <pin num="18" name="IO1_5" type="bidirectional"/>
+        <pin num="19" name="IO1_6" type="bidirectional"/>
+        <pin num="20" name="IO1_7" type="bidirectional"/>
+        <pin num="21" name="A0" type="passive"/>
+        <pin num="22" name="SCL" type="bidirectional"/>
+        <pin num="23" name="SDA" type="bidirectional"/>
+        <pin num="24" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="RT9080">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">RT9080</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="passive"/>
+        <pin num="4" name="NC" type="no_connect"/>
+        <pin num="5" name="VOUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="RY3730">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">RY3730</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SW" type="passive"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="FB" type="passive"/>
+        <pin num="4" name="CTRL" type="passive"/>
+        <pin num="5" name="OVP" type="passive"/>
+        <pin num="6" name="IN" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="SW_PUSH">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_PUSH</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="SY6280">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SY6280</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT" type="power_out"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="ISET" type="passive"/>
+        <pin num="4" name="EN" type="passive"/>
+        <pin num="5" name="IN" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="TP">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="TPS651851">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS651851</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VREF" type="passive"/>
+        <pin num="2" name="~{INT}" type="open_collector"/>
+        <pin num="3" name="VNEG" type="passive"/>
+        <pin num="4" name="VNEG_IN" type="passive"/>
+        <pin num="5" name="WAKEUP" type="passive"/>
+        <pin num="6" name="DGND" type="power_in"/>
+        <pin num="7" name="INT_LDO" type="passive"/>
+        <pin num="8" name="AGND1" type="power_in"/>
+        <pin num="9" name="VNEG_DIS" type="passive"/>
+        <pin num="10" name="VIN" type="power_in"/>
+        <pin num="11" name="NC" type="no_connect"/>
+        <pin num="12" name="VCOM_CTRL" type="passive"/>
+        <pin num="13" name="NC" type="no_connect"/>
+        <pin num="14" name="VCOM_DIS" type="passive"/>
+        <pin num="15" name="VCOM" type="passive"/>
+        <pin num="16" name="VCOM_PWR" type="passive"/>
+        <pin num="17" name="SCL" type="bidirectional"/>
+        <pin num="18" name="SDA" type="bidirectional"/>
+        <pin num="19" name="VPOS_DIS" type="passive"/>
+        <pin num="20" name="NC" type="no_connect"/>
+        <pin num="21" name="PWRUP" type="passive"/>
+        <pin num="22" name="PBKG" type="passive"/>
+        <pin num="23" name="PWR_GOOD" type="open_collector"/>
+        <pin num="24" name="VIN_P" type="power_in"/>
+        <pin num="25" name="VN_SW" type="passive"/>
+        <pin num="26" name="VN" type="passive"/>
+        <pin num="27" name="VEE_IN" type="passive"/>
+        <pin num="28" name="VEE_DRV" type="passive"/>
+        <pin num="29" name="VEE_DIS" type="passive"/>
+        <pin num="30" name="VEE_D" type="passive"/>
+        <pin num="31" name="VEE_FB" type="passive"/>
+        <pin num="32" name="PGND2" type="power_in"/>
+        <pin num="33" name="VDDH_FB" type="passive"/>
+        <pin num="34" name="VDDH_D" type="passive"/>
+        <pin num="35" name="VDDH_DIS" type="passive"/>
+        <pin num="36" name="VDDH_DRV" type="passive"/>
+        <pin num="37" name="VDDH_IN" type="passive"/>
+        <pin num="38" name="NC" type="no_connect"/>
+        <pin num="39" name="NC" type="no_connect"/>
+        <pin num="40" name="VB_SW" type="passive"/>
+        <pin num="41" name="PGND1" type="power_in"/>
+        <pin num="42" name="VB" type="passive"/>
+        <pin num="43" name="VPOS_IN" type="passive"/>
+        <pin num="44" name="VPOS" type="passive"/>
+        <pin num="45" name="VIN3P3" type="power_in"/>
+        <pin num="46" name="V3P3" type="power_out"/>
+        <pin num="47" name="TS" type="passive"/>
+        <pin num="48" name="AGND2" type="power_in"/>
+        <pin num="49" name="EP/PBKG" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="USBLC6-2SC6">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">USBLC6-2SC6</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="I/O1" type="passive"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="I/O2" type="passive"/>
+        <pin num="4" name="I/O2" type="passive"/>
+        <pin num="5" name="VBUS" type="power_in"/>
+        <pin num="6" name="I/O1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JCPInk" part="USB_C_16P">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB_C_16P</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A4" name="VBUS" type="power_in"/>
+        <pin num="A5" name="CC1" type="passive"/>
+        <pin num="A6" name="D+" type="passive"/>
+        <pin num="A7" name="D-" type="passive"/>
+        <pin num="A8" name="SBU1" type="no_connect"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="power_in"/>
+        <pin num="B5" name="CC2" type="passive"/>
+        <pin num="B6" name="D+" type="passive"/>
+        <pin num="B7" name="D-" type="passive"/>
+        <pin num="B8" name="SBU2" type="no_connect"/>
+        <pin num="SH" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="JCPInk">
+      <uri>${KIPRJMOD}/JCPInk.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/3V3" class="Default">
+      <node ref="C1" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C12" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C13" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C14" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C15" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C16" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C17" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C2" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C28" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C3" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C4" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R1" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R12" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R13" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R14" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R15" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R2" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R23" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R24" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R25" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R41" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R42" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R8" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R9" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="TP6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="3V3_2" pintype="power_in"/>
+      <node ref="U2" pin="45" pinfunction="VIN3P3_45" pintype="power_in"/>
+      <node ref="U3" pin="24" pinfunction="VDD_24" pintype="power_in"/>
+      <node ref="U5" pin="5" pinfunction="VOUT_5" pintype="power_out"/>
+      <node ref="U7" pin="10" pinfunction="VDD_IO_10" pintype="power_in"/>
+      <node ref="U7" pin="2" pinfunction="CS_2" pintype="passive"/>
+      <node ref="U7" pin="3" pinfunction="SDO/SA0_3" pintype="passive"/>
+      <node ref="U7" pin="9" pinfunction="VDD_9" pintype="power_in"/>
+      <node ref="U8" pin="5" pinfunction="IN_5" pintype="power_in"/>
+    </net>
+    <net code="2" name="/CC1" class="Default">
+      <node ref="J1" pin="A5" pinfunction="CC1_A5" pintype="passive"/>
+      <node ref="R3" pin="1" pinfunction="~_1" pintype="passive"/>
+    </net>
+    <net code="3" name="/CC2" class="Default">
+      <node ref="J1" pin="B5" pinfunction="CC2_B5" pintype="passive"/>
+      <node ref="R4" pin="1" pinfunction="~_1" pintype="passive"/>
+    </net>
+    <net code="4" name="/CHG_ILIM" class="Default">
+      <node ref="R6" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U4" pin="7" pinfunction="ILIM/VSET_7" pintype="passive"/>
+    </net>
+    <net code="5" name="/CHG_ISET" class="Default">
+      <node ref="R7" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U4" pin="8" pinfunction="ISET_8" pintype="passive"/>
+    </net>
+    <net code="6" name="/CHG_STAT1" class="Default">
+      <node ref="R8" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U3" pin="8" pinfunction="IO0_4_8" pintype="bidirectional"/>
+      <node ref="U4" pin="9" pinfunction="STAT1_9" pintype="open_collector"/>
+    </net>
+    <net code="7" name="/CHG_STAT2" class="Default">
+      <node ref="R9" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U3" pin="9" pinfunction="IO0_5_9" pintype="bidirectional"/>
+      <node ref="U4" pin="3" pinfunction="STAT2_3" pintype="open_collector"/>
+    </net>
+    <net code="8" name="/CHG_TS" class="Default">
+      <node ref="R5" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="TS/MR_6" pintype="passive"/>
+    </net>
+    <net code="9" name="/CKH" class="Default">
+      <node ref="J2" pin="13" pinfunction="XCL_13" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="IO4_4" pintype="bidirectional"/>
+    </net>
+    <net code="10" name="/CKV" class="Default">
+      <node ref="J2" pin="7" pinfunction="CKV_7" pintype="passive"/>
+      <node ref="U1" pin="25" pinfunction="IO48_25" pintype="bidirectional"/>
+    </net>
+    <net code="11" name="/D0" class="Default">
+      <node ref="J2" pin="14" pinfunction="D0_14" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="IO5_5" pintype="bidirectional"/>
+    </net>
+    <net code="12" name="/D1" class="Default">
+      <node ref="J2" pin="15" pinfunction="D1_15" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="IO6_6" pintype="bidirectional"/>
+    </net>
+    <net code="13" name="/D2" class="Default">
+      <node ref="J2" pin="16" pinfunction="D2_16" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="IO7_7" pintype="bidirectional"/>
+    </net>
+    <net code="14" name="/D3" class="Default">
+      <node ref="J2" pin="17" pinfunction="D3_17" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="IO15_8" pintype="bidirectional"/>
+    </net>
+    <net code="15" name="/D4" class="Default">
+      <node ref="J2" pin="18" pinfunction="D4_18" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="IO16_9" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="/D5" class="Default">
+      <node ref="J2" pin="19" pinfunction="D5_19" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="IO17_10" pintype="bidirectional"/>
+    </net>
+    <net code="17" name="/D6" class="Default">
+      <node ref="J2" pin="20" pinfunction="D6_20" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="IO18_11" pintype="bidirectional"/>
+    </net>
+    <net code="18" name="/D7" class="Default">
+      <node ref="J2" pin="21" pinfunction="D7_21" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="IO8_12" pintype="bidirectional"/>
+    </net>
+    <net code="19" name="/D8" class="Default">
+      <node ref="J2" pin="23" pinfunction="D8_23" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="IO9_17" pintype="bidirectional"/>
+    </net>
+    <net code="20" name="/D9" class="Default">
+      <node ref="J2" pin="24" pinfunction="D9_24" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="IO10_18" pintype="bidirectional"/>
+    </net>
+    <net code="21" name="/D10" class="Default">
+      <node ref="J2" pin="25" pinfunction="D10_25" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="IO11_19" pintype="bidirectional"/>
+    </net>
+    <net code="22" name="/D11" class="Default">
+      <node ref="J2" pin="26" pinfunction="D11_26" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="IO12_20" pintype="bidirectional"/>
+    </net>
+    <net code="23" name="/D12" class="Default">
+      <node ref="J2" pin="27" pinfunction="D12_27" pintype="passive"/>
+      <node ref="U1" pin="21" pinfunction="IO13_21" pintype="bidirectional"/>
+    </net>
+    <net code="24" name="/D13" class="Default">
+      <node ref="J2" pin="28" pinfunction="D13_28" pintype="passive"/>
+      <node ref="U1" pin="22" pinfunction="IO14_22" pintype="bidirectional"/>
+    </net>
+    <net code="25" name="/D14" class="Default">
+      <node ref="J2" pin="29" pinfunction="D14_29" pintype="passive"/>
+      <node ref="U1" pin="23" pinfunction="IO21_23" pintype="bidirectional"/>
+    </net>
+    <net code="26" name="/D15" class="Default">
+      <node ref="J2" pin="30" pinfunction="D15_30" pintype="passive"/>
+      <node ref="U1" pin="24" pinfunction="IO47_24" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="/EN" class="Default">
+      <node ref="C5" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R1" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="TP9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="EN_3" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="/EPD_MODE" class="Default">
+      <node ref="J2" pin="6" pinfunction="MODE_6" pintype="passive"/>
+      <node ref="U3" pin="14" pinfunction="IO1_1_14" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="/EPD_OE" class="Default">
+      <node ref="J2" pin="33" pinfunction="XOE_33" pintype="passive"/>
+      <node ref="U3" pin="13" pinfunction="IO1_0_13" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="/EPD_VDD" class="Default">
+      <node ref="C29" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="J2" pin="11" pinfunction="VDD_11" pintype="passive"/>
+      <node ref="J2" pin="34" pinfunction="TEST_34" pintype="passive"/>
+      <node ref="J2" pin="5" pinfunction="VDD_5" pintype="passive"/>
+      <node ref="U2" pin="46" pinfunction="V3P3_46" pintype="power_out"/>
+    </net>
+    <net code="31" name="/EXP_INT" class="Default">
+      <node ref="R15" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U1" pin="31" pinfunction="IO38_31" pintype="bidirectional"/>
+      <node ref="U3" pin="1" pinfunction="~{INT}_1" pintype="open_collector"/>
+    </net>
+    <net code="32" name="/FG_ALRT" class="Default">
+      <node ref="R12" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U3" pin="11" pinfunction="IO0_7_11" pintype="bidirectional"/>
+      <node ref="U6" pin="5" pinfunction="~{ALRT}_5" pintype="open_collector"/>
+    </net>
+    <net code="33" name="/FLC_A" class="Default">
+      <node ref="C23" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="D6" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="J3" pin="3" pinfunction="C_A_3" pintype="passive"/>
+      <node ref="TP12" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U11" pin="5" pinfunction="OVP_5" pintype="passive"/>
+    </net>
+    <net code="34" name="/FLC_K" class="Default">
+      <node ref="J3" pin="4" pinfunction="C_K_4" pintype="passive"/>
+      <node ref="R28" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="TP13" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U11" pin="3" pinfunction="FB_3" pintype="passive"/>
+    </net>
+    <net code="35" name="/FLC_SW" class="Default">
+      <node ref="D6" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="L4" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U11" pin="1" pinfunction="SW_1" pintype="passive"/>
+    </net>
+    <net code="36" name="/FLW_A" class="Default">
+      <node ref="C21" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="D5" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="W_A_1" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="W_A_2" pintype="passive"/>
+      <node ref="TP10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U10" pin="5" pinfunction="OVP_5" pintype="passive"/>
+    </net>
+    <net code="37" name="/FLW_K" class="Default">
+      <node ref="J3" pin="5" pinfunction="W_K_5" pintype="passive"/>
+      <node ref="J3" pin="6" pinfunction="W_K_6" pintype="passive"/>
+      <node ref="R26" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="TP11" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U10" pin="3" pinfunction="FB_3" pintype="passive"/>
+    </net>
+    <net code="38" name="/FLW_SW" class="Default">
+      <node ref="D5" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="L3" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U10" pin="1" pinfunction="SW_1" pintype="passive"/>
+    </net>
+    <net code="39" name="/FL_PWM_C" class="Default">
+      <node ref="R29" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U1" pin="15" pinfunction="IO3_15" pintype="bidirectional"/>
+      <node ref="U11" pin="4" pinfunction="CTRL_4" pintype="passive"/>
+    </net>
+    <net code="40" name="/FL_PWM_W" class="Default">
+      <node ref="R27" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="IO46_16" pintype="bidirectional"/>
+      <node ref="U10" pin="4" pinfunction="CTRL_4" pintype="passive"/>
+    </net>
+    <net code="41" name="/GND" class="Default">
+      <node ref="BT1" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="C1" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C10" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C11" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C12" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C13" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C14" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C15" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C16" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C17" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C18" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C19" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C2" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C20" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C21" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C22" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C23" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C24" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C25" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C26" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C27" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C28" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C29" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C3" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C30" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C31" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C32" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C33" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C34" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C35" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C36" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C37" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C38" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C39" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C4" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C40" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C42" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C43" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C44" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C46" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C47" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C48" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C5" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C6" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C7" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C8" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C9" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="J1" pin="A1" pinfunction="GND_A1" pintype="passive"/>
+      <node ref="J1" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J1" pin="SH" pinfunction="SHIELD_SH" pintype="passive"/>
+      <node ref="J2" pin="12" pinfunction="VSS_12" pintype="passive"/>
+      <node ref="J2" pin="22" pinfunction="VSS_22" pintype="passive"/>
+      <node ref="J2" pin="9" pinfunction="VSS_9" pintype="passive"/>
+      <node ref="J2" pin="MP" pinfunction="MP_MP" pintype="passive"/>
+      <node ref="J3" pin="MP" pinfunction="MP_MP" pintype="passive"/>
+      <node ref="J4" pin="6" pinfunction="VSS_6" pintype="power_in"/>
+      <node ref="J4" pin="SH" pinfunction="SHIELD_SH" pintype="passive"/>
+      <node ref="L1" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R11" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R16" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R17" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R26" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R27" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R28" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R29" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R3" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R30" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R31" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R32" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R33" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R35" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R36" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R38" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R39" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R4" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R40" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R5" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R6" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R7" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="TP8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="U1" pin="40" pinfunction="GND_40" pintype="power_in"/>
+      <node ref="U1" pin="41" pinfunction="EP_41" pintype="power_in"/>
+      <node ref="U10" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U11" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U2" pin="14" pinfunction="VCOM_DIS_14" pintype="passive"/>
+      <node ref="U2" pin="32" pinfunction="PGND2_32" pintype="power_in"/>
+      <node ref="U2" pin="41" pinfunction="PGND1_41" pintype="power_in"/>
+      <node ref="U2" pin="48" pinfunction="AGND2_48" pintype="power_in"/>
+      <node ref="U2" pin="6" pinfunction="DGND_6" pintype="power_in"/>
+      <node ref="U2" pin="8" pinfunction="AGND1_8" pintype="power_in"/>
+      <node ref="U3" pin="12" pinfunction="VSS_12" pintype="power_in"/>
+      <node ref="U3" pin="2" pinfunction="A1_2" pintype="passive"/>
+      <node ref="U3" pin="21" pinfunction="A0_21" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="A2_3" pintype="passive"/>
+      <node ref="U4" pin="11" pinfunction="EP_11" pintype="power_in"/>
+      <node ref="U4" pin="4" pinfunction="~{CE}_4" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="GND_5" pintype="power_in"/>
+      <node ref="U5" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U6" pin="1" pinfunction="CTG_1" pintype="passive"/>
+      <node ref="U6" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U6" pin="6" pinfunction="QSTRT_6" pintype="passive"/>
+      <node ref="U6" pin="9" pinfunction="EP_9" pintype="power_in"/>
+      <node ref="U7" pin="5" pinfunction="NC_5" pintype="passive"/>
+      <node ref="U7" pin="6" pinfunction="GND_6" pintype="power_in"/>
+      <node ref="U7" pin="7" pinfunction="RES_7" pintype="passive"/>
+      <node ref="U7" pin="8" pinfunction="GND_8" pintype="power_in"/>
+      <node ref="U8" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U9" pin="2" pinfunction="GND_2" pintype="power_in"/>
+    </net>
+    <net code="42" name="/IMU_INT1" class="Default">
+      <node ref="U1" pin="39" pinfunction="IO1_39" pintype="bidirectional"/>
+      <node ref="U7" pin="12" pinfunction="INT1_12" pintype="bidirectional"/>
+    </net>
+    <net code="43" name="/INT_LDO" class="Default">
+      <node ref="C25" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="INT_LDO_7" pintype="passive"/>
+    </net>
+    <net code="44" name="/KEY_DOWN" class="Default">
+      <node ref="R25" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="SW4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="IO0_1_5" pintype="bidirectional"/>
+    </net>
+    <net code="45" name="/KEY_MENU" class="Default">
+      <node ref="R23" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="6" pinfunction="IO0_2_6" pintype="bidirectional"/>
+    </net>
+    <net code="46" name="/KEY_PWR" class="Default">
+      <node ref="R2" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="27" pinfunction="IO0/BOOT_27" pintype="bidirectional"/>
+    </net>
+    <net code="47" name="/KEY_UP" class="Default">
+      <node ref="R24" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="SW3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="4" pinfunction="IO0_0_4" pintype="bidirectional"/>
+    </net>
+    <net code="48" name="/LEH" class="Default">
+      <node ref="J2" pin="32" pinfunction="XLE_32" pintype="passive"/>
+      <node ref="U1" pin="35" pinfunction="IO42_35" pintype="bidirectional"/>
+    </net>
+    <net code="49" name="/SCL" class="Default">
+      <node ref="R14" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U1" pin="33" pinfunction="IO40_33" pintype="bidirectional"/>
+      <node ref="U2" pin="17" pinfunction="SCL_17" pintype="bidirectional"/>
+      <node ref="U3" pin="22" pinfunction="SCL_22" pintype="bidirectional"/>
+      <node ref="U6" pin="7" pinfunction="SCL_7" pintype="bidirectional"/>
+      <node ref="U7" pin="1" pinfunction="SCL_1" pintype="bidirectional"/>
+    </net>
+    <net code="50" name="/SDA" class="Default">
+      <node ref="R13" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U1" pin="32" pinfunction="IO39_32" pintype="bidirectional"/>
+      <node ref="U2" pin="18" pinfunction="SDA_18" pintype="bidirectional"/>
+      <node ref="U3" pin="23" pinfunction="SDA_23" pintype="bidirectional"/>
+      <node ref="U6" pin="8" pinfunction="SDA_8" pintype="bidirectional"/>
+      <node ref="U7" pin="4" pinfunction="SDA_4" pintype="bidirectional"/>
+    </net>
+    <net code="51" name="/SD_CLK" class="Default">
+      <node ref="J4" pin="5" pinfunction="CLK_5" pintype="passive"/>
+      <node ref="U1" pin="37" pinfunction="TXD0/IO43_37" pintype="bidirectional"/>
+    </net>
+    <net code="52" name="/SD_CMD" class="Default">
+      <node ref="J4" pin="3" pinfunction="CMD_3" pintype="passive"/>
+      <node ref="R18" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U1" pin="36" pinfunction="RXD0/IO44_36" pintype="bidirectional"/>
+    </net>
+    <net code="53" name="/SD_D0" class="Default">
+      <node ref="J4" pin="7" pinfunction="DAT0_7" pintype="passive"/>
+      <node ref="R19" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U1" pin="38" pinfunction="IO2_38" pintype="bidirectional"/>
+    </net>
+    <net code="54" name="/SD_D1" class="Default">
+      <node ref="J4" pin="8" pinfunction="DAT1_8" pintype="passive"/>
+      <node ref="R20" pin="2" pinfunction="~_2" pintype="passive"/>
+    </net>
+    <net code="55" name="/SD_D2" class="Default">
+      <node ref="J4" pin="1" pinfunction="DAT2_1" pintype="passive"/>
+      <node ref="R21" pin="2" pinfunction="~_2" pintype="passive"/>
+    </net>
+    <net code="56" name="/SD_D3" class="Default">
+      <node ref="J4" pin="2" pinfunction="DAT3/CD_2" pintype="passive"/>
+      <node ref="R22" pin="2" pinfunction="~_2" pintype="passive"/>
+    </net>
+    <net code="57" name="/SD_EN" class="Default">
+      <node ref="R17" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U3" pin="7" pinfunction="IO0_3_7" pintype="bidirectional"/>
+      <node ref="U8" pin="4" pinfunction="EN_4" pintype="passive"/>
+    </net>
+    <net code="58" name="/SD_ISET" class="Default">
+      <node ref="R16" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U8" pin="3" pinfunction="ISET_3" pintype="passive"/>
+    </net>
+    <net code="59" name="/SD_VDD" class="Default">
+      <node ref="C18" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C19" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="J4" pin="4" pinfunction="VDD_4" pintype="power_in"/>
+      <node ref="R18" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R19" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R20" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R21" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R22" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U8" pin="1" pinfunction="OUT_1" pintype="power_out"/>
+    </net>
+    <net code="60" name="/STH" class="Default">
+      <node ref="J2" pin="31" pinfunction="XSTL_31" pintype="passive"/>
+      <node ref="U1" pin="34" pinfunction="IO41_34" pintype="bidirectional"/>
+    </net>
+    <net code="61" name="/STV" class="Default">
+      <node ref="J2" pin="8" pinfunction="SPV_8" pintype="passive"/>
+      <node ref="U1" pin="26" pinfunction="IO45_26" pintype="bidirectional"/>
+    </net>
+    <net code="62" name="/TPS_PWRGOOD" class="Default">
+      <node ref="R42" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U2" pin="23" pinfunction="PWR_GOOD_23" pintype="open_collector"/>
+      <node ref="U3" pin="19" pinfunction="IO1_6_19" pintype="bidirectional"/>
+    </net>
+    <net code="63" name="/TPS_PWRUP" class="Default">
+      <node ref="U2" pin="21" pinfunction="PWRUP_21" pintype="passive"/>
+      <node ref="U3" pin="16" pinfunction="IO1_3_16" pintype="bidirectional"/>
+    </net>
+    <net code="64" name="/TPS_TS" class="Default">
+      <node ref="R39" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R40" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U2" pin="47" pinfunction="TS_47" pintype="passive"/>
+    </net>
+    <net code="65" name="/TPS_VCOM_CTRL" class="Default">
+      <node ref="U2" pin="12" pinfunction="VCOM_CTRL_12" pintype="passive"/>
+      <node ref="U3" pin="17" pinfunction="IO1_4_17" pintype="bidirectional"/>
+    </net>
+    <net code="66" name="/TPS_WAKEUP" class="Default">
+      <node ref="U2" pin="5" pinfunction="WAKEUP_5" pintype="passive"/>
+      <node ref="U3" pin="18" pinfunction="IO1_5_18" pintype="bidirectional"/>
+    </net>
+    <net code="67" name="/TPS_nINT" class="Default">
+      <node ref="R41" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="~{INT}_2" pintype="open_collector"/>
+      <node ref="U3" pin="20" pinfunction="IO1_7_20" pintype="bidirectional"/>
+    </net>
+    <net code="68" name="/USB_DN" class="Default">
+      <node ref="J1" pin="A7" pinfunction="D-_A7" pintype="passive"/>
+      <node ref="J1" pin="B7" pinfunction="D-_B7" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="IO19/USB_D-_13" pintype="bidirectional"/>
+      <node ref="U9" pin="3" pinfunction="I/O2_3" pintype="passive"/>
+      <node ref="U9" pin="4" pinfunction="I/O2_4" pintype="passive"/>
+    </net>
+    <net code="69" name="/USB_DP" class="Default">
+      <node ref="J1" pin="A6" pinfunction="D+_A6" pintype="passive"/>
+      <node ref="J1" pin="B6" pinfunction="D+_B6" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="IO20/USB_D+_14" pintype="bidirectional"/>
+      <node ref="U9" pin="1" pinfunction="I/O1_1" pintype="passive"/>
+      <node ref="U9" pin="6" pinfunction="I/O1_6" pintype="passive"/>
+    </net>
+    <net code="70" name="/VB" class="Default">
+      <node ref="C33" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C34" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U2" pin="37" pinfunction="VDDH_IN_37" pintype="passive"/>
+      <node ref="U2" pin="42" pinfunction="VB_42" pintype="passive"/>
+      <node ref="U2" pin="43" pinfunction="VPOS_IN_43" pintype="passive"/>
+    </net>
+    <net code="71" name="/VBAT" class="Default">
+      <node ref="BT1" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="C10" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C9" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U4" pin="2" pinfunction="BAT_2" pintype="passive"/>
+      <node ref="U6" pin="2" pinfunction="CELL_2" pintype="passive"/>
+      <node ref="U6" pin="3" pinfunction="VDD_3" pintype="power_in"/>
+    </net>
+    <net code="72" name="/VBUS" class="Default">
+      <node ref="C6" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="J1" pin="A4" pinfunction="VBUS_A4" pintype="power_in"/>
+      <node ref="J1" pin="B4" pinfunction="VBUS_B4" pintype="power_in"/>
+      <node ref="R10" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U4" pin="10" pinfunction="IN_10" pintype="power_in"/>
+      <node ref="U9" pin="5" pinfunction="VBUS_5" pintype="power_in"/>
+    </net>
+    <net code="73" name="/VBUS_DET" class="Default">
+      <node ref="R10" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R11" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U3" pin="10" pinfunction="IO0_6_10" pintype="bidirectional"/>
+    </net>
+    <net code="74" name="/VB_SW" class="Default">
+      <node ref="D2" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="L2" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U2" pin="40" pinfunction="VB_SW_40" pintype="passive"/>
+    </net>
+    <net code="75" name="/VCOM" class="Default">
+      <node ref="C39" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C40" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="J2" pin="10" pinfunction="VCOM_10" pintype="passive"/>
+      <node ref="R32" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="TP5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="15" pinfunction="VCOM_15" pintype="passive"/>
+    </net>
+    <net code="76" name="/VDDH_D" class="Default">
+      <node ref="C46" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="U2" pin="34" pinfunction="VDDH_D_34" pintype="passive"/>
+    </net>
+    <net code="77" name="/VDDH_DRV" class="Default">
+      <node ref="C45" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U2" pin="36" pinfunction="VDDH_DRV_36" pintype="passive"/>
+    </net>
+    <net code="78" name="/VDDH_FB" class="Default">
+      <node ref="R37" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R38" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U2" pin="33" pinfunction="VDDH_FB_33" pintype="passive"/>
+    </net>
+    <net code="79" name="/VDDH_PUMP" class="Default">
+      <node ref="C45" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="D4" pin="3" pinfunction="K1/A2_3" pintype="passive"/>
+    </net>
+    <net code="80" name="/VEE_D" class="Default">
+      <node ref="C42" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="K2_2" pintype="passive"/>
+      <node ref="U2" pin="30" pinfunction="VEE_D_30" pintype="passive"/>
+    </net>
+    <net code="81" name="/VEE_DRV" class="Default">
+      <node ref="C41" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U2" pin="28" pinfunction="VEE_DRV_28" pintype="passive"/>
+    </net>
+    <net code="82" name="/VEE_FB" class="Default">
+      <node ref="R34" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R35" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U2" pin="31" pinfunction="VEE_FB_31" pintype="passive"/>
+    </net>
+    <net code="83" name="/VEE_PUMP" class="Default">
+      <node ref="C41" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="D3" pin="3" pinfunction="K1/A2_3" pintype="passive"/>
+    </net>
+    <net code="84" name="/VGH" class="Default">
+      <node ref="C47" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C48" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="D4" pin="2" pinfunction="K2_2" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="VGH_3" pintype="passive"/>
+      <node ref="R36" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R37" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="TP1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="35" pinfunction="VDDH_DIS_35" pintype="passive"/>
+    </net>
+    <net code="85" name="/VGL" class="Default">
+      <node ref="C43" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C44" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="VGL_1" pintype="passive"/>
+      <node ref="R33" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R34" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="TP2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="29" pinfunction="VEE_DIS_29" pintype="passive"/>
+    </net>
+    <net code="86" name="/VNEG" class="Default">
+      <node ref="C37" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C38" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="J2" pin="38" pinfunction="VNEG_38" pintype="passive"/>
+      <node ref="R31" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="TP4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="VNEG_3" pintype="passive"/>
+      <node ref="U2" pin="9" pinfunction="VNEG_DIS_9" pintype="passive"/>
+    </net>
+    <net code="87" name="/VNEG_IN" class="Default">
+      <node ref="C30" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C31" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C32" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U2" pin="16" pinfunction="VCOM_PWR_16" pintype="passive"/>
+      <node ref="U2" pin="22" pinfunction="PBKG_22" pintype="passive"/>
+      <node ref="U2" pin="26" pinfunction="VN_26" pintype="passive"/>
+      <node ref="U2" pin="27" pinfunction="VEE_IN_27" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="VNEG_IN_4" pintype="passive"/>
+      <node ref="U2" pin="49" pinfunction="EP/PBKG_49" pintype="passive"/>
+    </net>
+    <net code="88" name="/VN_SW" class="Default">
+      <node ref="D1" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="L1" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U2" pin="25" pinfunction="VN_SW_25" pintype="passive"/>
+    </net>
+    <net code="89" name="/VPOS" class="Default">
+      <node ref="C35" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C36" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="J2" pin="36" pinfunction="VPOS_36" pintype="passive"/>
+      <node ref="R30" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="TP3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="19" pinfunction="VPOS_DIS_19" pintype="passive"/>
+      <node ref="U2" pin="44" pinfunction="VPOS_44" pintype="passive"/>
+    </net>
+    <net code="90" name="/VREF" class="Default">
+      <node ref="C24" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="VREF_1" pintype="passive"/>
+    </net>
+    <net code="91" name="/VSYS" class="Default">
+      <node ref="C11" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C20" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C22" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C26" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C27" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C7" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C8" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="L2" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="L3" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="L4" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="TP7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U10" pin="6" pinfunction="IN_6" pintype="power_in"/>
+      <node ref="U11" pin="6" pinfunction="IN_6" pintype="power_in"/>
+      <node ref="U2" pin="10" pinfunction="VIN_10" pintype="power_in"/>
+      <node ref="U2" pin="24" pinfunction="VIN_P_24" pintype="power_in"/>
+      <node ref="U4" pin="1" pinfunction="SYS_1" pintype="power_out"/>
+      <node ref="U5" pin="1" pinfunction="VIN_1" pintype="power_in"/>
+      <node ref="U5" pin="3" pinfunction="EN_3" pintype="passive"/>
+    </net>
+    <net code="92" name="unconnected-(J1-SBU1-PadA8)" class="Default">
+      <node ref="J1" pin="A8" pinfunction="SBU1_A8" pintype="no_connect"/>
+    </net>
+    <net code="93" name="unconnected-(J1-SBU2-PadB8)" class="Default">
+      <node ref="J1" pin="B8" pinfunction="SBU2_B8" pintype="no_connect"/>
+    </net>
+    <net code="94" name="unconnected-(J2-BORDER-Pad40)" class="Default">
+      <node ref="J2" pin="40" pinfunction="BORDER_40" pintype="no_connect"/>
+    </net>
+    <net code="95" name="unconnected-(J2-NC-Pad2)" class="Default">
+      <node ref="J2" pin="2" pinfunction="NC_2" pintype="no_connect"/>
+    </net>
+    <net code="96" name="unconnected-(J2-NC-Pad4)" class="Default">
+      <node ref="J2" pin="4" pinfunction="NC_4" pintype="no_connect"/>
+    </net>
+    <net code="97" name="unconnected-(J2-NC-Pad35)" class="Default">
+      <node ref="J2" pin="35" pinfunction="NC_35" pintype="no_connect"/>
+    </net>
+    <net code="98" name="unconnected-(J2-NC-Pad37)" class="Default">
+      <node ref="J2" pin="37" pinfunction="NC_37" pintype="no_connect"/>
+    </net>
+    <net code="99" name="unconnected-(J2-NC-Pad39)" class="Default">
+      <node ref="J2" pin="39" pinfunction="NC_39" pintype="no_connect"/>
+    </net>
+    <net code="100" name="unconnected-(J4-DET_A-Pad9)" class="Default">
+      <node ref="J4" pin="9" pinfunction="DET_A_9" pintype="no_connect"/>
+    </net>
+    <net code="101" name="unconnected-(J4-DET_B-Pad10)" class="Default">
+      <node ref="J4" pin="10" pinfunction="DET_B_10" pintype="no_connect"/>
+    </net>
+    <net code="102" name="unconnected-(U1-IO35-Pad28)" class="Default">
+      <node ref="U1" pin="28" pinfunction="IO35_28" pintype="no_connect"/>
+    </net>
+    <net code="103" name="unconnected-(U1-IO36-Pad29)" class="Default">
+      <node ref="U1" pin="29" pinfunction="IO36_29" pintype="no_connect"/>
+    </net>
+    <net code="104" name="unconnected-(U1-IO37-Pad30)" class="Default">
+      <node ref="U1" pin="30" pinfunction="IO37_30" pintype="no_connect"/>
+    </net>
+    <net code="105" name="unconnected-(U2-NC-Pad11)" class="Default">
+      <node ref="U2" pin="11" pinfunction="NC_11" pintype="no_connect"/>
+    </net>
+    <net code="106" name="unconnected-(U2-NC-Pad13)" class="Default">
+      <node ref="U2" pin="13" pinfunction="NC_13" pintype="no_connect"/>
+    </net>
+    <net code="107" name="unconnected-(U2-NC-Pad20)" class="Default">
+      <node ref="U2" pin="20" pinfunction="NC_20" pintype="no_connect"/>
+    </net>
+    <net code="108" name="unconnected-(U2-NC-Pad38)" class="Default">
+      <node ref="U2" pin="38" pinfunction="NC_38" pintype="no_connect"/>
+    </net>
+    <net code="109" name="unconnected-(U2-NC-Pad39)" class="Default">
+      <node ref="U2" pin="39" pinfunction="NC_39" pintype="no_connect"/>
+    </net>
+    <net code="110" name="unconnected-(U3-IO1_2-Pad15)" class="Default">
+      <node ref="U3" pin="15" pinfunction="IO1_2_15" pintype="no_connect"/>
+    </net>
+    <net code="111" name="unconnected-(U5-NC-Pad4)" class="Default">
+      <node ref="U5" pin="4" pinfunction="NC_4" pintype="no_connect"/>
+    </net>
+    <net code="112" name="unconnected-(U7-INT2-Pad11)" class="Default">
+      <node ref="U7" pin="11" pinfunction="INT2_11" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

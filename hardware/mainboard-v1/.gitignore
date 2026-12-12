@@ -1,0 +1,5 @@
+build/
+jlcpcb/gerber/
+*.kicad_prl
+*-backups/
+fp-info-cache
