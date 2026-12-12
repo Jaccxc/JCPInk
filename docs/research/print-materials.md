@@ -11,7 +11,7 @@ Evidence tags: **Q** = read from the manufacturer's TDS PDF or a live page on 20
 | **Primary** (front frame, grip-cover core, key caps) | **PETG**, matte if you can get it (Bambu PETG HF / PETG Basic / PETG Matte, or any good brand) | **0.9–1.1×** (Bambu Asia MSRP: PETG HF US$13.99, PETG Basic US$16.99 vs PLA Basic US$15.99; Shopee TW generic PETG NT$179–310 vs PLA NT$249–338) |
 | **Stiffness upgrade**, only with a hardened nozzle | **PETG-CF** for parts at least 10 mm from the Wi-Fi antenna | 1.5–2× (Shopee TW NT$448–639; Bambu US$31.99) |
 | **Fallback** for more heat margin, only on an enclosed printer | **ASA** | 1.7–2.3× (Shopee TW NT$499–680; Bambu US$29.99) |
-| **Stiffener** | **Keep the 0.4 mm aluminium back plate** from `mechanical/enclosure-b` | — |
+| **Stiffener** | ~~Keep the 0.4 mm aluminium back plate~~. **Decided 2026-12-12: all-printed 1.4 mm PETG back** (same stiffness, reading area 6.0 mm, about +16 g) | — |
 | **Second material** | TPU on the grip skin (already in enclosure-b); key caps stay rigid PETG | TPU 95A NT$458–639 |
 
 Why PETG:
