@@ -36,7 +36,7 @@ Grouping: (A) 7.8" + keys → (B) 7" color + keys → (C) 7" B/W + keys → (D) 
 | B8 | Bigme 大我 B751C / B751C S / B7 / B7 Pro (2024–26) | 7" K3 | Y | Y | Y | 212 / 212 / 215 R | 7.0 / 7.0 / 5.8 R | Android 11 / 14 / 14; KOReader APK. All have pen support | B751C ¥1,549–1,849 R, 60-day low ¥1,242.65 R; B7 ¥2,199 list / ¥1,759 pre-sale R; B7 Pro 8+128 ¥2,299–2,399 (2026-07) | ≈ 6,150–10,885 E | ? | [33][34][35][36] |
 | B9 | iReader 掌阅 Ocean 5C (2025) | 7" K3 | Y (2 keys, right bezel) R | Y (30 levels) | Y | 198 R | ~7 R | Android-based; third-party apps unverified for 5C (reported open on Ocean 5 Pro) | ¥1,799 list (2025-10); ¥1,617 reported deal (2026-09) | ≈ 8,005–8,905 E | ? | [37][29][38] |
 | B10 | Readmoo mooInk Nana (2025) | 7" K3 | Y (+ shortcut key; gravity sensor remaps keys) | ? | Y | ? | ? | Closed (Readmoo); KOReader ? | — | 8,369 (PChome 2026-12-12, list 8,999) | ? | [39][40] |
-| B11 | momoBOOK Color (2025) | 7" K3 | Y | Y (24 levels) | Y | 216 R | 3.2 R (thinnest) | Closed (momo store); KOReader ?. Same mass, thickness, battery and resolution as Moaan Pantone 7, so possibly the same OEM design (E) | — | 6,999 pre-order (2025-01); 7,299 promo listing, undated R | ? | [41][42] |
+| B11 | momoBOOK Color (2025) | 7" K3 | Y | Y (24 levels) | Y | 216 R | 3.2 R (thinnest) | Closed (momo store); KOReader ?. Same mass, thickness, battery and resolution as Moaan Pantone 7, so possibly the same OEM design (E) | — | 6,999 pre-order (2025-01); list 7,299, **5,099** time-limited 12/01–12/31 (2026-12-12 R) | ? | [41][42] |
 | B12 | iReader Ocean 4C (2024) | 7" K3 | Y R | Y | Y | ? | ? | Android-based; openness ? | ¥1,699 launch R | ≈ 8,410 E | ? | [43] |
 | **C** | **7" B/W with keys** | | | | | | | | | | | |
 | C1 | Kobo Libra 2 (2021, discontinued 2024) | 7" Carta 1200, 300 PPI | Y | Y | Y | 215 R | 9.0 R | Kobo Linux; KOReader native | — | New: none | **US$80–210 R ≈ 2,650–6,945 E** (eBay/Swappa; Taiwan used not checked) | [44][45] |
@@ -44,7 +44,7 @@ Grouping: (A) 7.8" + keys → (B) 7" color + keys → (C) 7" B/W + keys → (D) 
 | C3 | BOOX Go 7 (2025) | 7" Carta 1300, 300 PPI | Y | Y | Y | 195 R | 6.4 R | Android 13 + Google Play; KOReader APK | ? | **7,421** (PChome 2026-12-12, list 7,980) | ? | [47][48] |
 | C4 | BOOX Leaf5+ (2026) | 7" Carta 1300, 300 PPI | Y | Y | Y | 192 R | ? | Android (13 per snippets), open; pen support | ¥1,899 list; ¥1,709–1,749 deals R | ≈ 8,460–9,400 E | ? | [49][50] |
 | C5 | iReader Ocean 6 Pro (2026-10) | 7" Carta 1300, 300 PPI | Y | Y (30 levels) | Y | 196 R | ~7 R | Android-based; openness ? | ¥1,799 | ≈ 8,905 E | ? | [51] |
-| C6 | momoBOOK B/W (2025) | 7", 300 PPI | Y | Y (24 levels) | Y | 216 R | 3.2 R (thinnest) | Closed | — | 5,999 pre-order (2025-01); 4,899 time-limited promo, undated R | ? | [41][42] |
+| C6 | momoBOOK B/W (2025) | 7", 300 PPI | Y | Y (24 levels) | Y | 216 R | 3.2 R (thinnest) | Closed | — | 5,999 pre-order (2025-01); list 6,299, **3,999** time-limited 12/01–12/31, limit 1 per person, plus a 30-day 樂讀包 subscription (2026-12-12 R). The user reports about **2,500** after stacking coupons and rebates (not reproduced logged out) | ? | [41][42] |
 | C7 | Meebook M7 (2023) | 6.8" Carta 1200, 300 PPI | Y (remappable) | Y | Y | 236 R | 7.4 R | Android 11; KOReader APK | ? | US$199 MSRP ≈ 6,580 E (import) | ? | [52][53] |
 | C8 | Kobo Sage (2021, 8") | 8" Carta 1200, 300 PPI | Y | Y | Y | 240.4 R | 7.6 R | Kobo Linux; KOReader native | — | — | US$132–200 R ≈ 4,365–6,615 E | [54][55] |
 | C9 | Kindle Oasis 3 (2019, discontinued) | 7" Carta, 300 PPI | Y | Y | Y | 188 R | 8.4 R | Kindle firmware; KOReader jb, depends on firmware version | — | — | ? (not checked) | [56] |
@@ -76,7 +76,8 @@ Not found or not checked: Hanvon N10 mini 2 (7.8", pen-first, page keys ?), HyRe
 If 7" is acceptable, Taiwan retail already offers Kaleido 3 + keys + warm light for NT$7,000–8,500 (momoBOOK Color, BOOX Go Color 7 Gen II, Kobo Libra Colour). China offers the same class for ¥1,450–1,620 (≈ NT$7,200–8,000 E), so after the 2026 CNY/TWD move China is no cheaper than Taiwan.
 
 **(b) 7–7.8" B/W 300 PPI + keys + warm light, cheapest:**
-- At 7", the cheapest new unit is momoBOOK B/W at NT$4,899–5,999, but it is closed. The cheapest open new unit is BOOX Go 7 at NT$7,421 (Android 13). The cheapest overall is a used Kobo Libra 2 at about US$80–210 (≈ NT$2,650–6,950 E). DIY B/W (NT$3,700–5,750) ties momoBOOK and loses to a used Libra 2.
+- At 7", the cheapest new unit is momoBOOK B/W at NT$3,999 (Dec 2026 promo, about 2,500 with coupons and rebates), but it is closed. The cheapest open new unit is BOOX Go 7 at NT$7,421 (Android 13). The cheapest overall is a used Kobo Libra 2 at about US$80–210 (≈ NT$2,650–6,950 E). DIY B/W (NT$3,700–5,750) now loses to the momoBOOK promo as well as to a used Libra 2.
+- **Why momoBOOK is that cheap (2026-12-12, E):** it is a store-locked device: books come only from momo, and every unit ships with a 樂讀包 subscription trial. So momo can sell the hardware near or below cost and earn on books (the Kindle model). The hardware looks like a shared OEM design (see B11), with a commodity 7" panel and a quad-core A55. The 6,299 / 7,299 list prices are anchors for steady promos. Nearly two years after launch, a Christmas clearance is plausible but unconfirmed.
 - At 7.8", the only keyed option is the PocketBook InkPad 4 at €229–259 (≈ NT$8,200–9,250 E, plus import). Here **DIY B/W wins by roughly NT$2,500–5,500**, because no Taiwan- or China-retail 7.8" B/W reader with body keys was found.
 
 **(c) Hackable / KOReader-capable reader with keys, cheapest:**
@@ -142,7 +143,7 @@ Implication for go/no-go gate 5 in `requirements.md`: for **7.8" color**, DIY co
 - [39] PChome 2026-12-12: https://24h.pchome.com.tw/prod/DCBR0O-A900J944W (mooInk Nana 8,369), https://24h.pchome.com.tw/prod/DCBR0O-A900JVXUJ (mooInk Chill 7,439)
 - [40] https://technews.tw/?p=1285822 (mooInk Nana: keys, gravity-sensor key remap, NT$9,299 MSRP)
 - [41] https://technews.tw/2025/01/17/momobook-ereader/ (2025-01-17: 216 g, 3.2 mm, 24-level warm/cool light, closed, NT$5,999 / 6,999)
-- [42] https://www.momoshop.com.tw/product/14604027 and https://www.momoshop.com.tw/product/13635230 (promo prices from search snippets, undated; page blocked automated fetch)
+- [42] https://www.momoshop.com.tw/product/14604027 and https://www.momoshop.com.tw/product/13635230 (promo prices from search snippets, undated; page blocked automated fetch). 2026-12-12 in browser: https://www.momoshop.com.tw/product/13635231 (B/W, 3,999 limited to 12/31, gift: 好書隨我讀 30-day 樂讀包) and https://www.momoshop.com.tw/categories/4003900005 (colour 5,099)
 - [43] https://www.ithome.com/0/784/966.htm (Ocean 4C ¥1,699, via search snippet)
 - [44] https://comparisontabl.es/e-readers/kobo-libra-2/
 - [45] https://swappa.com/sell/product/kobo-libra-2 and eBay listings found via search (US$80–210 used)
